@@ -1,0 +1,44 @@
+.c-breadcrumb {
+  margin-bottom: 1.5rem;
+}
+
+.c-breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-breadcrumb__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: @color-text;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.c-breadcrumb__item + .c-breadcrumb__item::before {
+  content: "/";
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.c-breadcrumb__link {
+  color: @color-text;
+  text-decoration: none;
+  transition: color @transition-base;
+}
+
+.c-breadcrumb__link:hover,
+.c-breadcrumb__link:focus-visible {
+  color: @color-primary;
+}
+
+.c-breadcrumb__item[aria-current="page"] {
+  color: @color-heading;
+  font-weight: 700;
+}

@@ -1,0 +1,127 @@
+.c-slider {
+  position: relative;
+}
+
+.c-slider__viewport {
+  overflow: hidden;
+  border-radius: @radius-lg;
+}
+
+.c-slider .swiper-slide {
+  height: auto;
+}
+
+.c-slider__media {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: @radius-lg;
+  border-top-right-radius: @radius-lg;
+}
+
+.c-slider__media img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.c-slider__card {
+  height: 100%;
+  background-color: @color-surface;
+  border: 1px solid @color-border;
+  border-radius: @radius-lg;
+  box-shadow: 0 18px 40px @color-shadow;
+  overflow: hidden;
+}
+
+.c-slider__body {
+  padding: 1.5rem;
+}
+
+.c-slider__title {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.c-slider__text {
+  margin-bottom: 0;
+}
+
+.c-slider__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.c-slider__arrows {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.c-slider__arrow {
+  width: 3.25rem;
+  height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: @color-heading;
+  background-color: @color-surface;
+  border: 1px solid @color-border;
+  border-radius: 50%;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+}
+
+.c-slider__arrow:hover,
+.c-slider__arrow:focus {
+  color: #ffffff;
+  background-color: @color-primary;
+  border-color: @color-primary;
+  transform: translateY(-2px);
+}
+
+.c-slider__arrow.swiper-button-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.c-slider__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.c-slider__pagination .swiper-pagination-bullet {
+  width: 0.75rem;
+  height: 0.75rem;
+  margin: 0 !important;
+  background-color: rgba(15, 23, 42, 0.2);
+  opacity: 1;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.c-slider__pagination .swiper-pagination-bullet-active {
+  background-color: @color-primary;
+  transform: scale(1.15);
+}
+
+@media (max-width: 767.98px) {
+  .c-slider__media img {
+    height: 240px;
+  }
+
+  .c-slider__controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .c-slider__arrows,
+  .c-slider__pagination {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,60 @@
+@keyframes c-skeleton-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.c-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.c-skeleton-card {
+  padding: 1.5rem;
+  background-color: @color-surface;
+  border: 1px solid @color-border;
+  border-radius: @radius-lg;
+}
+
+.c-skeleton {
+  display: block;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e2e8f0 25%, #f8fafc 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: c-skeleton-shimmer 1.4s linear infinite;
+}
+
+.c-skeleton--title {
+  width: 70%;
+  height: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.c-skeleton--text {
+  width: 100%;
+  height: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.c-skeleton--text:last-child {
+  width: 80%;
+  margin-bottom: 0;
+}
+
+.c-skeleton--media {
+  width: 100%;
+  height: 180px;
+  margin-bottom: 1rem;
+  border-radius: @radius-md;
+}
+
+@media (max-width: 991.98px) {
+  .c-skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+}

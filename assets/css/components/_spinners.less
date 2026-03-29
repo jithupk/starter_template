@@ -1,0 +1,44 @@
+@keyframes c-spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.c-spinner-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.c-spinner {
+  display: inline-block;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0.25rem solid rgba(15, 118, 110, 0.14);
+  border-top-color: @color-primary;
+  border-radius: 50%;
+  animation: c-spinner-rotate 0.75s linear infinite;
+}
+
+.c-spinner--sm {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-width: 0.1875rem;
+}
+
+.c-spinner--lg {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-width: 0.3125rem;
+}
+
+.c-spinner--accent {
+  border-color: rgba(245, 158, 11, 0.18);
+  border-top-color: @color-accent;
+}
+
+.c-spinner--light {
+  border-color: rgba(255, 255, 255, 0.24);
+  border-top-color: #ffffff;
+}

@@ -1,0 +1,42 @@
+.c-lightbox-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.c-lightbox-preview {
+  padding: 2rem;
+  background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+  border-radius: @radius-lg;
+  color: #ffffff;
+}
+
+.c-lightbox-preview h3,
+.c-lightbox-preview p {
+  color: #ffffff;
+}
+
+.c-lightbox-preview p {
+  max-width: 56ch;
+}
+
+.c-video-modal .c-modal__dialog {
+  max-width: 960px;
+}
+
+.c-video-frame {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: @radius-md;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.c-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

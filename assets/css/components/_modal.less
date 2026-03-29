@@ -1,0 +1,118 @@
+body.modal-open {
+  overflow: hidden;
+}
+
+.c-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.c-modal.is-active {
+  display: flex;
+}
+
+.c-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.64);
+  backdrop-filter: blur(8px);
+}
+
+.c-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 760px);
+  max-height: calc(100vh - 3rem);
+  display: flex;
+  flex-direction: column;
+  background-color: @color-surface;
+  border: 1px solid rgba(219, 228, 238, 0.9);
+  border-radius: 1.5rem;
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+  transform: translateY(16px) scale(0.98);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.c-modal.is-active .c-modal__dialog {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.c-modal__header,
+.c-modal__body,
+.c-modal__footer {
+  padding: 1.5rem;
+}
+
+.c-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid @color-border;
+}
+
+.c-modal__title {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.c-modal__text {
+  margin-bottom: 0;
+}
+
+.c-modal__body {
+  overflow-y: auto;
+}
+
+.c-modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  border-top: 1px solid @color-border;
+}
+
+.c-modal__close {
+  width: 3rem;
+  height: 3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: @color-heading;
+  background-color: rgba(15, 118, 110, 0.08);
+  border: 0;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.c-modal__close:hover,
+.c-modal__close:focus {
+  color: #ffffff;
+  background-color: @color-primary;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 767.98px) {
+  .c-modal {
+    padding: 1rem;
+  }
+
+  .c-modal__header,
+  .c-modal__body,
+  .c-modal__footer {
+    padding: 1.25rem;
+  }
+
+  .c-modal__footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

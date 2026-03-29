@@ -1,0 +1,56 @@
+.c-progress-demo {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.c-progress {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.c-progress__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.c-progress__label {
+  margin-bottom: 0;
+  color: @color-heading;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.c-progress__value {
+  color: @color-text;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.c-progress__track {
+  position: relative;
+  height: 0.875rem;
+  background-color: @color-surface-alt;
+  border: 1px solid @color-border;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.c-progress__bar {
+  height: 100%;
+  background: linear-gradient(90deg, @color-primary 0%, @color-accent 100%);
+  border-radius: 999px;
+}
+
+.c-progress--success .c-progress__bar {
+  background: linear-gradient(90deg, #16a34a 0%, #22c55e 100%);
+}
+
+.c-progress--warning .c-progress__bar {
+  background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 100%);
+}
+
+.c-progress--danger .c-progress__bar {
+  background: linear-gradient(90deg, #dc2626 0%, #f87171 100%);
+}

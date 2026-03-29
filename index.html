@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional landing page starter with local Bootstrap, LESS, and reusable custom components.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Allstate Starter</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="./assets/vendor/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet/less" type="text/css" href="./assets/css/main.less">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="site-wrapper overflow-hidden">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <a class="navbar-brand site-brand" href="./index.html">All<span>state</span></a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNav"
+            aria-controls="primaryNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="primaryNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+              <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="#case-studies">Case Studies</a></li>
+              <li class="nav-item"><a class="nav-link" href="#blogs">Insights</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <li class="nav-item"><a class="nav-link" href="./style-guide.html">Style Guide</a></li>
+              <li class="nav-item ms-lg-2"><a class="btn btn-brand" href="#lead-form">Start Project</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="hero-section section-space">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+              <div class="hero-badge w-fit">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Professional Starter Template</span>
+              </div>
+              <span class="eyebrow">Reusable Boilerplate</span>
+              <h1 class="hero-title">Start new landing pages from a clean production-ready foundation.</h1>
+              <p class="hero-text">
+                This page is now the lighter starter version. It keeps only the practical base structure for real project work,
+                while the style guide and reusable component library live in separate reference pages.
+              </p>
+              <div class="hero-actions d-flex flex-wrap gap-3">
+                <a class="btn btn-brand" href="./style-guide.html">Open Style Guide</a>
+                <a class="btn btn-outline-brand" href="#services">Explore Sections</a>
+                <button class="btn btn-outline-brand" type="button" data-modal-target="#demoModal">Open Modal</button>
+              </div>
+              <div class="trust-list">
+                <span class="trust-list__item"><i class="fa-solid fa-check"></i> Local vendor assets</span>
+                <span class="trust-list__item"><i class="fa-solid fa-check"></i> LESS partial architecture</span>
+                <span class="trust-list__item"><i class="fa-solid fa-check"></i> Separate guide and showcase pages</span>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="hero-card">
+                <div class="hero-card__label">Starter Focus</div>
+                <ul class="hero-card__list">
+                  <li>Cleaner page for actual project builds</li>
+                  <li>Core sections you will usually keep</li>
+                  <li>Fast access to the style guide and showcase</li>
+                  <li>Shared JS and LESS already wired</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-space section-muted">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="section-heading mb-0">
+                <span class="eyebrow">About</span>
+                <h2 class="section-title">Build polished landing pages faster with a starter that is already structured for real client work.</h2>
+                <p class="section-text">This starter is designed to reduce repetitive setup work, keep the codebase cleaner, and make future projects easier to scale.</p>
+                <p class="section-text">Use it when you want strong foundations for service pages, campaigns, launch pages, and content-rich marketing sites without rebuilding common patterns every time.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="about-grid">
+                <article class="info-card">
+                  <h3 class="info-card__title">Reusable Systems</h3>
+                  <p class="info-card__text">Shared components, local vendor assets, and a cleaner LESS structure help projects move faster from kickoff to launch.</p>
+                </article>
+                <article class="info-card">
+                  <h3 class="info-card__title">Flexible Content</h3>
+                  <p class="info-card__text">Landing pages, inner pages, and reusable sections stay easy to adapt without changing the foundation each time.</p>
+                </article>
+                <article class="info-card">
+                  <h3 class="info-card__title">Better Handoffs</h3>
+                  <p class="info-card__text">The separation between starter pages, style guide, and component showcase makes the project easier to understand later.</p>
+                </article>
+                <article class="info-card">
+                  <h3 class="info-card__title">Scalable Workflow</h3>
+                  <p class="info-card__text">Start with the essentials, keep only the sections you need, and expand the system when a project really calls for it.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Services</span>
+            <h2 class="section-title">Reusable service cards built from the same base content card structure.</h2>
+            <p class="section-text">This keeps your service section visually consistent with blogs, case studies, and other content-heavy sections.</p>
+          </div>
+
+          <div class="content-grid">
+            <article class="c-card c-card--service">
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Strategy</span><span>Planning</span></div>
+                <h3 class="c-card__title">Landing Page Strategy</h3>
+                <p class="c-card__text">Use this card for service overviews, offer summaries, and solution-based sections where clear structure matters.</p>
+                <ul class="service-list">
+                  <li><i class="fa-solid fa-check"></i><span>Offer and content mapping</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Section planning and hierarchy</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Conversion-focused structure</span></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="c-card c-card--service">
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Design</span><span>UI System</span></div>
+                <h3 class="c-card__title">Custom Interface Design</h3>
+                <p class="c-card__text">A shared card foundation lets you style services cleanly without inventing a whole new block pattern each time.</p>
+                <ul class="service-list">
+                  <li><i class="fa-solid fa-check"></i><span>Section-level visual hierarchy</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Reusable component styling</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Responsive layout decisions</span></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="c-card c-card--service">
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Build</span><span>Frontend</span></div>
+                <h3 class="c-card__title">Frontend Development</h3>
+                <p class="c-card__text">Keep these cards for implementation services, support packages, technical capabilities, or process-based deliverables.</p>
+                <ul class="service-list">
+                  <li><i class="fa-solid fa-check"></i><span>LESS architecture</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Reusable components</span></li>
+                  <li><i class="fa-solid fa-check"></i><span>Local vendor integration</span></li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="why-choose-us" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Why Choose Us</span>
+            <h2 class="section-title">A reusable value-proposition section for trust, strengths, and differentiators.</h2>
+            <p class="section-text">Use this section when you want to explain why your offer is stronger, clearer, or more reliable than alternatives.</p>
+          </div>
+
+          <div class="why-choose-grid">
+            <article class="why-choose-card">
+              <span class="why-choose-card__icon"><i class="fa-solid fa-layer-group"></i></span>
+              <h3>Reusable systems</h3>
+              <p>Build faster with repeatable sections, shared components, and a structure that scales across future projects.</p>
+            </article>
+            <article class="why-choose-card">
+              <span class="why-choose-card__icon"><i class="fa-solid fa-compass-drafting"></i></span>
+              <h3>Cleaner architecture</h3>
+              <p>Keep the codebase easier to maintain by separating layout, components, utilities, and page-specific styling.</p>
+            </article>
+            <article class="why-choose-card">
+              <span class="why-choose-card__icon"><i class="fa-solid fa-rocket"></i></span>
+              <h3>Faster launch cycles</h3>
+              <p>Spend less time rebuilding common patterns and more time customizing the project for real business needs.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Process</span>
+            <h2 class="section-title">A repeatable process section helps explain how projects move from idea to launch.</h2>
+            <p class="section-text">This is one of the most reusable sections for service pages and landing pages because it turns your workflow into a clear trust-building story.</p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card">
+              <span class="process-card__number">01</span>
+              <h3>Discovery</h3>
+              <p>Clarify goals, audience, offer, and content priorities so the page structure starts with the right foundation.</p>
+            </article>
+            <article class="process-card">
+              <span class="process-card__number">02</span>
+              <h3>Design System</h3>
+              <p>Translate the content into reusable sections and consistent visual patterns that can scale across future pages.</p>
+            </article>
+            <article class="process-card">
+              <span class="process-card__number">03</span>
+              <h3>Build And QA</h3>
+              <p>Develop the page with reusable components, responsive behavior, and a cleaner structure that is easier to maintain.</p>
+            </article>
+            <article class="process-card">
+              <span class="process-card__number">04</span>
+              <h3>Launch Support</h3>
+              <p>Prepare the page for real project use, then refine sections and content as the campaign or business needs evolve.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="section-space">
+        <div class="container">
+          <div class="section-heading text-center">
+            <span class="eyebrow">Stats</span>
+            <h2 class="section-title mx-auto">Use a counter section when you need quick proof points before deeper content.</h2>
+            <p class="section-text mx-auto">This works well after your value section or before case studies to make the page feel more credible at a glance.</p>
+          </div>
+
+          <div class="c-counter-grid">
+            <article class="c-counter-card">
+              <div class="c-counter-card__value" data-counter="120">0</div>
+              <p class="c-counter-card__label">Projects launched</p>
+            </article>
+            <article class="c-counter-card">
+              <div class="c-counter-card__value" data-counter="48">0</div>
+              <p class="c-counter-card__label">Reusable sections</p>
+            </article>
+            <article class="c-counter-card">
+              <div class="c-counter-card__value" data-counter="92">0</div>
+              <p class="c-counter-card__label">Client retention rate</p>
+            </article>
+            <article class="c-counter-card">
+              <div class="c-counter-card__value" data-counter="14">0</div>
+              <p class="c-counter-card__label">Days average launch cycle</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="case-studies" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Case Studies</span>
+            <h2 class="section-title">Show proof, outcomes, and project stories with one reusable card base.</h2>
+            <p class="section-text">These cards use the shared card structure from <code>_cards.less</code> and only add section-specific styling in the page layer.</p>
+          </div>
+
+          <div class="content-grid">
+            <article class="c-card c-card--case-study">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Planning session for a conversion-focused project">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Insurance</span><span>+42% Leads</span></div>
+                <h3 class="c-card__title">Lead generation landing page redesign</h3>
+                <p class="c-card__text">Highlight the challenge, your solution, and a measurable result so visitors quickly understand the project value.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--case-study">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" alt="Workspace representing a service website project">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Services</span><span>+31% Conversion</span></div>
+                <h3 class="c-card__title">Service page system for faster campaign launches</h3>
+                <p class="c-card__text">Use the same card layout for case study summaries, before-and-after stories, and results-based highlights.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read Story <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--case-study">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80" alt="Analytics review during a digital campaign meeting">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>Campaign</span><span>+58% CTR</span></div>
+                <h3 class="c-card__title">Campaign microsite with a reusable content system</h3>
+                <p class="c-card__text">This keeps your case-study styling consistent while still letting each section type feel distinct through small modifiers.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Explore Results <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading text-center">
+            <span class="eyebrow">Pricing</span>
+            <h2 class="section-title mx-auto">A pricing section is useful whenever the offer is structured and comparison matters.</h2>
+            <p class="section-text mx-auto">Keep this when you have fixed packages, retainers, or service tiers. Remove it when the project needs custom quoting only.</p>
+          </div>
+
+          <div class="c-pricing-grid">
+            <article class="c-pricing-card">
+              <span class="c-pricing-card__kicker eyebrow">Starter</span>
+              <h3>Launch Page</h3>
+              <p class="c-pricing-card__price">$899 <span>/ project</span></p>
+              <p>Best for smaller campaigns that need a clean landing page and fast turnaround.</p>
+              <ul class="c-pricing-card__list">
+                <li><i class="fa-solid fa-check"></i><span>Up to 5 sections</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Responsive build</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Basic form setup</span></li>
+              </ul>
+              <a class="btn btn-outline-brand w-100" href="#contact">Choose Plan</a>
+            </article>
+
+            <article class="c-pricing-card c-pricing-card--featured">
+              <span class="c-pricing-card__kicker eyebrow">Popular</span>
+              <h3>Growth Page</h3>
+              <p class="c-pricing-card__price">$1,499 <span>/ project</span></p>
+              <p>A stronger option for campaigns that need reusable sections, richer content, and conversion-focused polish.</p>
+              <ul class="c-pricing-card__list">
+                <li><i class="fa-solid fa-check"></i><span>Up to 10 sections</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Custom components</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Slider and modal integration</span></li>
+              </ul>
+              <a class="btn btn-brand w-100" href="#contact">Get Started</a>
+            </article>
+
+            <article class="c-pricing-card">
+              <span class="c-pricing-card__kicker eyebrow">Custom</span>
+              <h3>Scale System</h3>
+              <p class="c-pricing-card__price">Custom <span>/ quote</span></p>
+              <p>Use this for multi-page builds, design systems, inner pages, or broader campaign ecosystems.</p>
+              <ul class="c-pricing-card__list">
+                <li><i class="fa-solid fa-check"></i><span>Custom page count</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Reusable page templates</span></li>
+                <li><i class="fa-solid fa-check"></i><span>Ongoing optimization</span></li>
+              </ul>
+              <a class="btn btn-outline-brand w-100" href="#contact">Request Quote</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Testimonials</span>
+            <h2 class="section-title">A testimonial section is a strong reusable trust block for almost every service-focused page.</h2>
+            <p class="section-text">Use it after case studies, near a CTA, or before contact to reinforce outcomes and reduce hesitation.</p>
+          </div>
+
+          <div class="c-testimonial-grid">
+            <article class="c-testimonial-card">
+              <div class="c-testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="c-testimonial-card__quote">The reusable starter saved a huge amount of setup time and made the project structure much easier to manage.</p>
+              <div class="c-testimonial-card__author">
+                <img class="c-testimonial-card__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Portrait of a testimonial author">
+                <div class="c-testimonial-card__meta">
+                  <strong>Sarah Khan</strong>
+                  <span>Marketing Director</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-testimonial-card">
+              <div class="c-testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="c-testimonial-card__quote">Having the sections and components already organized meant we could focus on messaging instead of rebuilding patterns.</p>
+              <div class="c-testimonial-card__author">
+                <img class="c-testimonial-card__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Portrait of a testimonial author">
+                <div class="c-testimonial-card__meta">
+                  <strong>Daniel Joseph</strong>
+                  <span>Growth Lead</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-testimonial-card">
+              <div class="c-testimonial-card__stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="c-testimonial-card__quote">The split between starter pages and the showcase made the handoff cleaner and helped the team move faster.</p>
+              <div class="c-testimonial-card__author">
+                <img class="c-testimonial-card__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Portrait of a testimonial author">
+                <div class="c-testimonial-card__meta">
+                  <strong>Emily Roy</strong>
+                  <span>Product Manager</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="team" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Team</span>
+            <h2 class="section-title">Use a team section when the people behind the work help build trust.</h2>
+            <p class="section-text">This is especially useful for agencies, consultancies, founders, and service businesses where relationships matter.</p>
+          </div>
+
+          <div class="c-team-grid">
+            <article class="c-team-card">
+              <img class="c-team-card__image" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="Portrait of a team member">
+              <div class="c-team-card__body">
+                <span class="c-team-card__role">Strategy</span>
+                <h3>Sarah Khan</h3>
+                <p>Leads messaging, structure, and offer positioning so each page starts from the right conversion goal.</p>
+              </div>
+            </article>
+
+            <article class="c-team-card">
+              <img class="c-team-card__image" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80" alt="Portrait of a team member">
+              <div class="c-team-card__body">
+                <span class="c-team-card__role">Design</span>
+                <h3>Daniel Joseph</h3>
+                <p>Builds the visual direction and reusable interface system that keeps the page polished and consistent.</p>
+              </div>
+            </article>
+
+            <article class="c-team-card">
+              <img class="c-team-card__image" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=900&q=80" alt="Portrait of a team member">
+              <div class="c-team-card__body">
+                <span class="c-team-card__role">Development</span>
+                <h3>Emily Roy</h3>
+                <p>Turns the system into reusable HTML, LESS, and JS with clean structure and scalable component patterns.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="news" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">News</span>
+            <h2 class="section-title">Use the same base card for updates, press items, and announcements.</h2>
+            <p class="section-text">News cards usually need smaller meta emphasis and tighter summaries, so only those details change.</p>
+          </div>
+
+          <div class="content-grid">
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Workspace for company update news">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>April 12, 2026</span><span>Company Update</span></div>
+                <h3 class="c-card__title">New service line launched for regional campaigns</h3>
+                <p class="c-card__text">Use this pattern for internal announcements, company milestones, launch updates, or short newsroom entries.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read Update <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80" alt="Team presentation used for business news content">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>April 05, 2026</span><span>Press</span></div>
+                <h3 class="c-card__title">Team expansion supports faster project delivery</h3>
+                <p class="c-card__text">Press notes and business updates can stay visually aligned with blog and case study cards when they share one base component.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Open Story <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Creative collaboration for product news section">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>March 28, 2026</span><span>Announcement</span></div>
+                <h3 class="c-card__title">Reusable component library expanded for new projects</h3>
+                <p class="c-card__text">That makes it easier to keep all content sections feeling related without writing totally separate card systems.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">See Details <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="related-news" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Related News</span>
+            <h2 class="section-title">Keep a reusable related-news section for newsroom pages, press releases, and update archives.</h2>
+            <p class="section-text">This works well below a featured update or on inner news pages when you want readers to continue exploring recent announcements.</p>
+          </div>
+
+          <div class="related-posts-grid">
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Collaboration scene for related news">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>April 18, 2026</span><span>Update</span></div>
+                <h3 class="c-card__title">New client onboarding flow added to the starter workflow.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read Update <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80" alt="Presentation scene for related news">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>April 09, 2026</span><span>Press</span></div>
+                <h3 class="c-card__title">Template system expanded with new content sections for launch pages.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Open Story <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--news">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Workspace for related news card">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>March 30, 2026</span><span>Announcement</span></div>
+                <h3 class="c-card__title">Reference pages split into style guide and showcase for cleaner starter builds.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">See Details <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="blogs" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Blogs</span>
+            <h2 class="section-title">Blog cards can share the same structure and just adjust content emphasis.</h2>
+            <p class="section-text">This is useful because case studies, news, and blogs all need media, meta, title, text, and a CTA link.</p>
+          </div>
+
+          <div class="content-grid">
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" alt="Desk setup for article card">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>6 min read</span><span>Structure</span></div>
+                <h3 class="c-card__title">How to keep landing page projects organized from day one</h3>
+                <p class="c-card__text">Blog cards usually lean more on readable titles and summaries, but the base structure stays the same as the other content types.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80" alt="Content planning for blog section">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>7 min read</span><span>LESS</span></div>
+                <h3 class="c-card__title">Why one reusable card system saves time across many sections</h3>
+                <p class="c-card__text">You only maintain one base component and then adjust spacing, meta color, and tone based on the section context.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Continue Reading <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Notebook and workspace for blog card example">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>5 min read</span><span>Workflow</span></div>
+                <h3 class="c-card__title">A better split between starter pages and showcase pages</h3>
+                <p class="c-card__text">This kind of structure keeps the real project pages light while still preserving a strong reusable reference system.</p>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Open Post <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured-article" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Featured Article</span>
+            <h2 class="section-title">Use one larger content block when you want a lead story or spotlight piece.</h2>
+            <p class="section-text">This section still relies on the shared card foundation, just with a wider editorial layout and stronger visual emphasis.</p>
+          </div>
+
+          <article class="c-card c-card--featured">
+            <div class="featured-article">
+              <div class="featured-article__media">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1600&q=80" alt="Editorial workspace used for a featured article section">
+              </div>
+              <div class="featured-article__content">
+                <div class="c-card__meta"><span>Editorial Pick</span><span>8 min read</span></div>
+                <h3 class="c-card__title">How to turn a reusable starter into a faster production workflow for client projects.</h3>
+                <p class="c-card__text">Featured content is useful for hero-adjacent storytelling, thought-leadership sections, highlighted case-study summaries, or any section where one article needs more weight than the rest of the grid.</p>
+                <div class="featured-article__list">
+                  <span><i class="fa-solid fa-check"></i> Stronger visual hierarchy</span>
+                  <span><i class="fa-solid fa-check"></i> Uses the same card language</span>
+                  <span><i class="fa-solid fa-check"></i> Easy to convert into a campaign highlight</span>
+                </div>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read Featured Story <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="related-blogs" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Related Blogs</span>
+            <h2 class="section-title">Keep a reusable related-blogs section for blog details, case studies, and inner pages.</h2>
+            <p class="section-text">This works especially well at the end of article pages, service pages, or content hubs where you want to keep readers exploring.</p>
+          </div>
+
+          <div class="related-posts-grid">
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Team planning session for a related post card">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>4 min read</span><span>Planning</span></div>
+                <h3 class="c-card__title">Creating repeatable content sections without making every page feel the same.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=1200&q=80" alt="Desk and notebook for a related blog post example">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>5 min read</span><span>Systems</span></div>
+                <h3 class="c-card__title">Where section-specific styling should live when the card base is shared.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">Open Post <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="c-card c-card--blog">
+              <div class="c-card__media">
+                <img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?auto=format&fit=crop&w=1200&q=80" alt="Laptop and charts representing a reusable related posts section">
+              </div>
+              <div class="c-card__body">
+                <div class="c-card__meta"><span>3 min read</span><span>Workflow</span></div>
+                <h3 class="c-card__title">Using one starter, one inner page, and one showcase page without clutter.</h3>
+                <div class="c-card__footer">
+                  <a class="c-card__link" href="#">See Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="partners" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading text-center">
+            <span class="eyebrow">Partners</span>
+            <h2 class="section-title mx-auto">A logo strip is one of the most reusable trust sections in landing pages.</h2>
+            <p class="section-text mx-auto">Use it for clients, certifications, featured-in logos, platform partners, or association badges.</p>
+          </div>
+
+          <div class="logo-strip">
+            <span class="logo-strip__item">NorthPeak</span>
+            <span class="logo-strip__item">BrightLine</span>
+            <span class="logo-strip__item">VertexOne</span>
+            <span class="logo-strip__item">FieldStone</span>
+            <span class="logo-strip__item">Summit Co.</span>
+            <span class="logo-strip__item">Altura</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section-space">
+        <div class="container">
+          <div class="newsletter-shell">
+            <div class="newsletter-shell__content">
+              <span class="eyebrow">Newsletter</span>
+              <h2 class="section-title">Add one reusable subscription section for updates, insights, or campaign launches.</h2>
+              <p class="section-text">This block works on landing pages, blog archives, resource hubs, and near the footer when you want a soft conversion point.</p>
+            </div>
+
+            <form class="newsletter-shell__form" action="#" method="post">
+              <label class="visually-hidden" for="newsletterEmail">Email Address</label>
+              <input class="form-control" id="newsletterEmail" type="email" name="newsletter_email" placeholder="Enter your email address">
+              <button class="btn btn-brand" type="submit">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="section-space">
+        <div class="container">
+          <div class="c-lightbox-preview">
+            <span class="eyebrow">Video Section</span>
+            <h2 class="section-title">A video section works well when you want to explain the offer quickly without adding too much text.</h2>
+            <p class="section-text">Use it for founder intros, product walkthroughs, process explainers, testimonials, or campaign overviews.</p>
+            <button class="btn btn-brand c-lightbox-trigger" type="button" data-modal-target="#videoModal">
+              <i class="fa-solid fa-circle-play"></i>
+              <span>Watch Overview</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section-space section-muted">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section-title">A reusable FAQ section helps answer objections without making the page feel heavy.</h2>
+            <p class="section-text">This works well on service pages, product pages, and landing pages where a few clear answers can support conversions.</p>
+          </div>
+
+          <div class="faq-accordion">
+            <details class="accordion-item">
+              <summary class="accordion-trigger">Can this starter be reused for different industries?</summary>
+              <div class="accordion-content">
+                <p>Yes. The idea is to keep the structure reusable and swap content, section order, and visual direction per project without rebuilding the base each time.</p>
+              </div>
+            </details>
+
+            <details class="accordion-item">
+              <summary class="accordion-trigger">Should every project keep all these sections?</summary>
+              <div class="accordion-content">
+                <p>No. Treat this as a section library for real pages. Keep only the sections that support the project goals and remove the rest.</p>
+              </div>
+            </details>
+
+            <details class="accordion-item">
+              <summary class="accordion-trigger">Where should new project-specific styling go?</summary>
+              <div class="accordion-content">
+                <p>Shared component patterns should stay in component partials, and page-specific variations should live in the page layer so the base system stays reusable.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta-section" class="section-space section-muted">
+        <div class="container">
+          <div class="cta-banner text-center">
+            <span class="eyebrow">Call To Action</span>
+            <h2 class="section-title">Use one strong CTA section to guide users toward the next step.</h2>
+            <p class="section-text mx-auto">This block works well near the bottom of landing pages, after case study sections, or before the contact form.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 u-mt-24">
+              <a class="btn btn-brand" href="#contact">Start Your Project</a>
+              <a class="btn btn-outline-brand" href="./style-guide.html#structure">View Structure</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="locations" class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Locations</span>
+            <h2 class="section-title">Use a map section when location, regional coverage, or office presence helps build trust.</h2>
+            <p class="section-text">This pattern works for agencies, service businesses, clinics, local branches, and any project where geography matters.</p>
+          </div>
+
+          <div class="location-shell">
+            <div class="location-shell__map">
+              <iframe
+                title="Office location map"
+                src="https://www.google.com/maps?q=40.7128,-74.0060&z=12&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="location-shell__details">
+              <article class="location-card">
+                <span class="location-card__icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h3>New York Office</h3>
+                  <p>123 Business Street, Suite 400, New York, NY 10001</p>
+                </div>
+              </article>
+
+              <article class="location-card">
+                <span class="location-card__icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h3>Chicago Office</h3>
+                  <p>200 Market Avenue, Floor 8, Chicago, IL 60601</p>
+                </div>
+              </article>
+
+              <article class="location-card">
+                <span class="location-card__icon"><i class="fa-solid fa-clock"></i></span>
+                <div>
+                  <h3>Business Hours</h3>
+                  <p>Monday to Friday, 9:00 AM to 6:00 PM</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section-space section-muted">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5">
+              <div class="contact-card">
+                <span class="eyebrow">Contact Block</span>
+                <h2 class="section-title">Keep this side for quick details, sales copy, or trust messaging.</h2>
+                <p class="section-text">This remains a good default starter section for phone, email, address, business hours, or a short supporting message.</p>
+
+                <div class="contact-card__meta mt-4">
+                  <div class="contact-card__item">
+                    <span class="contact-card__icon"><i class="fa-solid fa-phone"></i></span>
+                    <div>
+                      <strong>Phone</strong>
+                      <p class="mb-0">+1 (000) 123-4567</p>
+                    </div>
+                  </div>
+                  <div class="contact-card__item">
+                    <span class="contact-card__icon"><i class="fa-regular fa-envelope"></i></span>
+                    <div>
+                      <strong>Email</strong>
+                      <p class="mb-0">hello@example.com</p>
+                    </div>
+                  </div>
+                  <div class="contact-card__item">
+                    <span class="contact-card__icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <div>
+                      <strong>Address</strong>
+                      <p class="mb-0">123 Business Street, City, Country</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="form-shell" id="lead-form">
+                <div class="section-heading mb-4">
+                  <span class="eyebrow">Lead Form</span>
+                  <h2 class="section-title">Use this as the default inquiry form for new projects.</h2>
+                  <p class="section-text">Swap fields as needed and connect it later to your real backend or form service.</p>
+                </div>
+
+                <form action="#" method="post">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label" for="fullName">Full Name</label>
+                      <input class="form-control" id="fullName" type="text" name="full_name" placeholder="Enter your name">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="emailAddress">Email Address</label>
+                      <input class="form-control" id="emailAddress" type="email" name="email" placeholder="Enter your email">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="phoneNumber">Phone Number</label>
+                      <input class="form-control" id="phoneNumber" type="tel" name="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="serviceType">Service Type</label>
+                      <select class="form-select" id="serviceType" name="service_type">
+                        <option value="" selected disabled>Select a service</option>
+                        <option value="landing-page">Landing Page</option>
+                        <option value="marketing-site">Marketing Site</option>
+                        <option value="redesign">Redesign</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="message">Project Details</label>
+                      <textarea class="form-control" id="message" name="message" placeholder="Tell us about your project"></textarea>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap gap-3 align-items-center">
+                      <button class="btn btn-brand" type="submit">Send Inquiry</button>
+                      <a class="btn btn-outline-brand" href="./style-guide.html#quick-access">View Guide</a>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__main">
+          <div class="site-footer__brand">
+            <a class="site-footer__logo" href="./index.html">All<span>state</span></a>
+            <p class="site-footer__text">A reusable landing page starter built for cleaner project setup, faster delivery, and scalable front-end structure.</p>
+            <div class="site-footer__social">
+              <a class="site-footer__social-link" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a class="site-footer__social-link" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a class="site-footer__social-link" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a class="site-footer__social-link" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="site-footer__nav">
+            <h3 class="site-footer__title">Quick Links</h3>
+            <ul class="site-footer__list">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__nav">
+            <h3 class="site-footer__title">Resources</h3>
+            <ul class="site-footer__list">
+              <li><a href="./style-guide.html">Style Guide</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#locations">Locations</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__contact">
+            <h3 class="site-footer__title">Contact</h3>
+            <ul class="site-footer__list site-footer__list--contact">
+              <li><i class="fa-solid fa-phone"></i><span>+1 (000) 123-4567</span></li>
+              <li><i class="fa-regular fa-envelope"></i><span>hello@example.com</span></li>
+              <li><i class="fa-solid fa-location-dot"></i><span>123 Business Street, City, Country</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p class="site-footer__copy">&copy; <span data-current-year></span> Allstate Starter. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="c-modal" id="demoModal" aria-hidden="true">
+    <div class="c-modal__backdrop" data-modal-close></div>
+    <div class="c-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <div class="c-modal__header">
+        <div>
+          <span class="eyebrow">Starter Modal</span>
+          <h2 class="c-modal__title" id="demoModalTitle">A lightweight modal is still available in the starter page.</h2>
+          <p class="c-modal__text">Keep a real-use example here if you want a lead form, promo, or quick inquiry modal on the base template.</p>
+        </div>
+        <button class="c-modal__close" type="button" aria-label="Close modal" data-modal-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="c-modal__body">
+        <p class="mb-0">Use the style guide for structure guidance and the showcase for component reference, while keeping this page focused on actual project content.</p>
+      </div>
+      <div class="c-modal__footer">
+        <button class="btn btn-outline-brand" type="button" data-modal-close>Close</button>
+        <a class="btn btn-brand" href="./style-guide.html">Open Style Guide</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-modal c-video-modal" id="videoModal" aria-hidden="true">
+    <div class="c-modal__backdrop" data-modal-close></div>
+    <div class="c-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <div class="c-modal__header">
+        <div>
+          <span class="eyebrow">Video Overview</span>
+          <h2 class="c-modal__title" id="videoModalTitle">Reusable video modal</h2>
+        </div>
+        <button class="c-modal__close" type="button" aria-label="Close video modal" data-modal-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="c-modal__body">
+        <div class="c-video-frame">
+          <iframe
+            data-video-frame
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0"
+            title="Project overview video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-cookie-bar" id="cookieBar" aria-live="polite">
+    <h2 class="c-cookie-bar__title">We value your privacy</h2>
+    <p class="c-cookie-bar__text">We use cookies to improve experience, analyze traffic, and support marketing. By clicking accept, you agree to our cookie usage. <a class="c-cookie-bar__link" href="#">Learn more</a>.</p>
+    <div class="c-cookie-bar__actions">
+      <button class="btn btn-outline-brand" type="button" data-cookie-action="reject">Reject</button>
+      <button class="btn btn-brand" type="button" data-cookie-action="accept">Accept</button>
+    </div>
+  </div>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="./assets/vendor/jquery/jquery-4.0.0.min.js"></script>
+  <script src="./assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="./assets/vendor/less/less.min.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

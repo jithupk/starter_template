@@ -1,0 +1,43 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(14px);
+  background-color: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(219, 228, 238, 0.85);
+}
+
+.navbar {
+  min-height: @header-height;
+}
+
+.site-brand {
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: @color-heading;
+}
+
+.site-brand span {
+  color: @color-primary;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: @color-heading;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: @color-primary;
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding-top: 1rem;
+  }
+}

@@ -1,0 +1,37 @@
+.c-counter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.c-counter-card {
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  background-color: @color-surface;
+  border: 1px solid @color-border;
+  border-radius: @radius-lg;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.c-counter-card__value {
+  margin-bottom: 0.5rem;
+  color: @color-heading;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+}
+
+.c-counter-card__label {
+  margin-bottom: 0;
+}
+
+@media (max-width: 991.98px) {
+  .c-counter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .c-counter-grid {
+    grid-template-columns: 1fr;
+  }
+}

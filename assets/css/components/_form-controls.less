@@ -1,0 +1,93 @@
+.c-control-demo {
+  display: grid;
+  gap: 1rem;
+}
+
+.c-check,
+.c-radio,
+.c-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.c-check input,
+.c-radio input,
+.c-switch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.c-check__box,
+.c-radio__dot {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border: 1px solid @color-border;
+  background-color: @color-surface;
+  transition: all @transition-base;
+}
+
+.c-check__box {
+  border-radius: 0.35rem;
+}
+
+.c-radio__dot {
+  border-radius: 50%;
+}
+
+.c-check__box::after,
+.c-radio__dot::after {
+  content: "";
+  width: 0.625rem;
+  height: 0.625rem;
+  background-color: @color-primary;
+  border-radius: inherit;
+  transform: scale(0);
+  transition: transform @transition-base;
+}
+
+.c-check input:checked + .c-check__box,
+.c-radio input:checked + .c-radio__dot {
+  border-color: @color-primary;
+}
+
+.c-check input:checked + .c-check__box::after,
+.c-radio input:checked + .c-radio__dot::after {
+  transform: scale(1);
+}
+
+.c-switch__track {
+  position: relative;
+  width: 3rem;
+  height: 1.75rem;
+  flex: 0 0 auto;
+  background-color: #cbd5e1;
+  border-radius: 999px;
+  transition: background-color @transition-base;
+}
+
+.c-switch__track::after {
+  content: "";
+  position: absolute;
+  top: 0.1875rem;
+  left: 0.1875rem;
+  width: 1.375rem;
+  height: 1.375rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: transform @transition-base;
+}
+
+.c-switch input:checked + .c-switch__track {
+  background-color: @color-primary;
+}
+
+.c-switch input:checked + .c-switch__track::after {
+  transform: translateX(1.25rem);
+}

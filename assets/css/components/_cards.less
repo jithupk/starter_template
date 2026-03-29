@@ -1,0 +1,161 @@
+.hero-card,
+.info-card,
+.stat-card,
+.contact-card,
+.c-card {
+  height: 100%;
+  padding: 2rem;
+  .card-surface();
+}
+
+.c-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+.c-card__media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.c-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.c-card:hover .c-card__media img {
+  transform: scale(1.04);
+}
+
+.c-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.c-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 0.875rem;
+  color: @color-text;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.c-card__title {
+  margin-bottom: 0.75rem;
+  color: @color-heading;
+  font-size: 1.375rem;
+}
+
+.c-card__text {
+  margin-bottom: 1.25rem;
+}
+
+.c-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.c-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: @color-primary;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.c-card__link:hover,
+.c-card__link:focus-visible {
+  color: @color-primary-dark;
+}
+
+.hero-card {
+  position: relative;
+}
+
+.hero-card::before {
+  content: "";
+  position: absolute;
+  inset: auto -20% -35% auto;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(245, 158, 11, 0.18) 0%, rgba(245, 158, 11, 0) 70%);
+}
+
+.hero-card__label {
+  margin-bottom: 1rem;
+  font-weight: 800;
+  color: @color-heading;
+}
+
+.hero-card__list li + li {
+  margin-top: 0.75rem;
+}
+
+.hero-card__list li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.hero-card__list li::before {
+  content: "";
+  position: absolute;
+  top: 0.6rem;
+  left: 0;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 50%;
+  background-color: @color-accent;
+}
+
+.info-card__title {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.stat-card__value {
+  margin-bottom: 0.5rem;
+  color: @color-heading;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.stat-card__label {
+  margin-bottom: 0;
+}
+
+.contact-card__meta {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-card__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.contact-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+  color: @color-primary;
+  background-color: rgba(15, 118, 110, 0.08);
+  border-radius: 50%;
+}

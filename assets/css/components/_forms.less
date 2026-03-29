@@ -1,0 +1,31 @@
+.form-shell {
+  padding: 2rem;
+  .card-surface();
+}
+
+.form-label {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  color: @color-heading;
+}
+
+.form-control,
+.form-select {
+  min-height: 54px;
+  padding: 0.875rem 1rem;
+  color: @color-heading;
+  border: 1px solid @color-border;
+  border-radius: @radius-md;
+  box-shadow: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: @color-primary;
+  box-shadow: 0 0 0 0.2rem rgba(15, 118, 110, 0.12);
+}
+
+textarea.form-control {
+  min-height: 144px;
+  resize: vertical;
+}
