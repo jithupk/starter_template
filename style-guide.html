@@ -17,9 +17,7 @@
   <link rel="stylesheet/less" type="text/css" href="./assets/css/main.less">
   <link rel="stylesheet/less" type="text/css" href="./assets/css/pages/_style-guide.less">
 </head>
-<body class="page-home">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
+<body class="style-guide-page">
   <div class="site-wrapper overflow-hidden">
     <header class="site-header">
       <nav class="navbar navbar-expand-lg navbar-light">
@@ -64,455 +62,477 @@
           </div>
         </div>
       </section>
-
-      <section id="colors" class="section-space section-muted">
+      <section id="colors" class="section-space colors">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Colors</span>
-            <h2 class="section-title">Only the colors currently used in the project.</h2>
+          <h2>Brand Colors</h2>
+          <div class="row u-mb-24">
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-primary"></span>
+                <h3 class="style-guide-card__title">Primary</h3>
+                <p>HEX:<code>#0f766e</code></p>
+                <p>Variable:<code>@color-primary</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-primary-dark"></span>
+                <h3 class="style-guide-card__title">Primary Dark</h3>
+                <p>HEX:<code>#115e59;</code></p>
+                <p>Variable:<code>@color-primary-dark</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-accent"></span>
+                <h3 class="style-guide-card__title">Accent</h3>
+                <p>HEX:<code>#f59e0b</code></p>
+                <p>Variable:<code>@color-accent</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-heading"></span>
+                <h3 class="style-guide-card__title">Heading</h3>
+                <p>HEX:<code>#0f172a</code></p>
+                <p>Variable:<code>@color-heading</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-text"></span>
+                <h3 class="style-guide-card__title">Text</h3>
+                <p>HEX:<code>#475569</code></p>
+                <p>Variable:<code>@color-text</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch swatch--bordered bg-surface"></span>
+                <h3 class="style-guide-card__title">Surface</h3>
+                <p>HEX:<code>#ffffff</code></p>
+                <p>Variable:<code>@color-surface</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch swatch--bordered bg-surface-alt"></span>
+                <h3 class="style-guide-card__title">Surface Alt</h3>
+                <p>HEX:<code>#f8fafc</code></p>
+                <p>Variable:<code>@color-surface-alt</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-border"></span>
+                <h3 class="style-guide-card__title">Border</h3>
+                <p>HEX:<code>#dbe4ee</code></p>
+                <p>Variable:<code>@color-border</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch swatch--bordered bg-shadow"></span>
+                <h class="style-guide-card__title">Shadow</h3>
+                <p>RGB:<code>rgba(15, 23, 42, 0.08)</code></p>
+                <p>Variable:<code>@color-shadow</code></p>
+              </div>
+            </div>
+            
           </div>
+          <h2>State Colors</h2>
+          <div class="row">
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-info"></span>
+                <h3 class="style-guide-card__title">Info</h3>
+                <p>HEX:<code>#2F80ED</code></p>
+                <p>Variable:<code>@color-info</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-success"></span>
+                <h3 class="style-guide-card__title">Success</h3>
+                <p>HEX:<code>#27AE60</code></p>
+                <p>Variable:<code>@color-success</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-warning"></span>
+                <h3 class="style-guide-card__title">Warning</h3>
+                <p>HEX:<code>#E2B93B</code></p>
+                <p>Variable:<code>@color-warning</code></p>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div class="card">
+                <span class="swatch bg-danger"></span>
+                <h3 class="style-guide-card__title">Danger</h3>
+                <p>HEX:<code>#EB5757</code></p>
+                <p>Variable:<code>@color-danger</code></p>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+    
+      <section id="typography" class="section-space typography">
+        <div class="container">
+          <span class="eyebrow">Typography</span>
+          <h2 class="section-title">Actual heading and text styles currently used in the project.</h2>
+          <h3>HEADLINES</h3>
+          <div class="row">
+            <div class="col-md-4">
+              <span class="eyebrow">Desktop</span>
+              <h1>Headline 1</h1>
+              <p>Class: <code>h1</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-          <div class="style-guide-grid">
-            <article class="style-guide-card">
-              <span class="style-guide-swatch" style="background-color: #0f766e;"></span>
-              <h3 class="style-guide-card__title">Primary</h3>
-              <p class="style-guide-card__meta">HEX: <code>#0F766E</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-primary</code></p>
-            </article>
+              <h2>Headline 2</h2>
+              <p>Class: <code>h2</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch" style="background-color: #115e59;"></span>
-              <h3 class="style-guide-card__title">Primary Dark</h3>
-              <p class="style-guide-card__meta">HEX: <code>#115E59</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-primary-dark</code></p>
-            </article>
+              <h3>Headline 3</h3>
+              <p>Class: <code>h3</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch" style="background-color: #f59e0b;"></span>
-              <h3 class="style-guide-card__title">Accent</h3>
-              <p class="style-guide-card__meta">HEX: <code>#F59E0B</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-accent</code></p>
-            </article>
+              <h4>Headline 4</h4>
+              <p>Class: <code>h4</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch" style="background-color: #0f172a;"></span>
-              <h3 class="style-guide-card__title">Heading</h3>
-              <p class="style-guide-card__meta">HEX: <code>#0F172A</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-heading</code></p>
-            </article>
+              <h5>Headline 5</h5>
+              <p>Class: <code>h5</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch" style="background-color: #475569;"></span>
-              <h3 class="style-guide-card__title">Text</h3>
-              <p class="style-guide-card__meta">HEX: <code>#475569</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-text</code></p>
-            </article>
+              <h6>Headline 6</h6>
+              <p>Class: <code>h6</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+            </div>
+            <div class="col-md-4">
+              <span class="eyebrow">Tablet</span>
+              <h1>Headline 1</h1>
+              <p>Class: <code>h1</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch style-guide-swatch--bordered" style="background-color: #ffffff;"></span>
-              <h3 class="style-guide-card__title">Surface</h3>
-              <p class="style-guide-card__meta">HEX: <code>#FFFFFF</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-surface</code></p>
-            </article>
+              <h2>Headline 2</h2>
+              <p>Class: <code>h2</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch style-guide-swatch--bordered" style="background-color: #f8fafc;"></span>
-              <h3 class="style-guide-card__title">Surface Alt</h3>
-              <p class="style-guide-card__meta">HEX: <code>#F8FAFC</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-surface-alt</code></p>
-            </article>
+              <h3>Headline 3</h3>
+              <p>Class: <code>h3</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
 
-            <article class="style-guide-card">
-              <span class="style-guide-swatch style-guide-swatch--bordered" style="background-color: #dbe4ee;"></span>
-              <h3 class="style-guide-card__title">Border</h3>
-              <p class="style-guide-card__meta">HEX: <code>#DBE4EE</code></p>
-              <p class="style-guide-card__meta">Variable: <code>@color-border</code></p>
-            </article>
+              <h4>Headline 4</h4>
+              <p>Class: <code>h4</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h5>Headline 5</h5>
+              <p>Class: <code>h5</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h6>Headline 6</h6>
+              <p>Class: <code>h6</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+            </div>
+            <div class="col-md-4">
+              <span class="eyebrow">Mobile</span>
+              <h1>Headline 1</h1>
+              <p>Class: <code>h1</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h2>Headline 2</h2>
+              <p>Class: <code>h2</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h3>Headline 3</h3>
+              <p>Class: <code>h3</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h4>Headline 4</h4>
+              <p>Class: <code>h4</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h5>Headline 5</h5>
+              <p>Class: <code>h5</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <h6>Headline 6</h6>
+              <p>Class: <code>h6</code></p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-4">
+              <h3>Body</h3>
+              <p class="text-large">Body Large</p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <p class="text-medium">Body Medium</p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <p>Body Normal</p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+
+              <small>Body Small</small>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+            </div>
+            <div class="col-md-4">
+              <h3>Label</h3>
+              <label for="">Extra Small Label 10px</label>
+              <label for="">Small Label 12px</label>
+              <label for="">Normal Label 14px</label>
+              <label for="">Large Label 16px</label>
+              <label for="">Extra Large Label 18px</label>
+            </div>
+            <div class="col-md-4">
+              <h3>Fields</h3>
+              <p class="text-placeholder">Text_Placeholder</p>
+              <p>Size: <code>bold 2rem/1.15</code></p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="typography" class="section-space">
+      <section id="spacing" class="section-space spacing">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Typography</span>
-            <h2 class="section-title">Actual heading and text styles currently used in the project.</h2>
-          </div>
-
-          <div class="style-guide-type-list">
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h1>Heading One Example</h1>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h1</code></p>
-                <p><strong>Size:</strong> Browser default `2em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h2>Heading Two Example</h2>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h2</code></p>
-                <p><strong>Size:</strong> Browser default `1.5em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h3>Heading Three Example</h3>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h3</code></p>
-                <p><strong>Size:</strong> Browser default `1.17em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h4>Heading Four Example</h4>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h4</code></p>
-                <p><strong>Size:</strong> Browser default `1em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h5>Heading Five Example</h5>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h5</code></p>
-                <p><strong>Size:</strong> Browser default `0.83em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <h6>Heading Six Example</h6>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>h6</code></p>
-                <p><strong>Size:</strong> Browser default `0.67em`</p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <p>Paragraph text example used for normal body copy across the project starter.</p>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>p</code></p>
-                <p><strong>Size:</strong> <code>1rem</code> via <code>body</code></p>
-              </div>
-            </article>
-
-            <article class="style-guide-type-item">
-              <div class="style-guide-type-item__preview">
-                <small>Small text example for supporting labels or helper text.</small>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Class / Style:</strong> <code>small</code> / <code>.eyebrow</code></p>
-                <p><strong>Size:</strong> Browser default `smaller`; <code>.eyebrow</code> is <code>0.875rem</code></p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="spacing" class="section-space section-muted">
-        <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Spacing System</span>
-            <h2 class="section-title">Actual spacing scale used in the utility system.</h2>
-          </div>
-
-          <div class="style-guide-space-list">
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">4px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-4</code> <code>.u-p-4</code> <code>.u-gap-4</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 4px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">8px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-8</code> <code>.u-p-8</code> <code>.u-gap-8</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 8px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">12px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-12</code> <code>.u-p-12</code> <code>.u-gap-12</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 12px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">16px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-16</code> <code>.u-p-16</code> <code>.u-gap-16</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 16px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">20px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-20</code> <code>.u-p-20</code> <code>.u-gap-20</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 20px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">24px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-24</code> <code>.u-p-24</code> <code>.u-gap-24</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 24px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">32px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-32</code> <code>.u-p-32</code> <code>.u-gap-32</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 32px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">40px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-40</code> <code>.u-p-40</code> <code>.u-gap-40</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 40px;"></span></div>
-            </article>
-
-            <article class="style-guide-space-item">
-              <div class="style-guide-space-item__meta">
-                <h3 class="style-guide-card__title">48px</h3>
-                <p class="style-guide-card__meta"><code>.u-m-48</code> <code>.u-p-48</code> <code>.u-gap-48</code></p>
-              </div>
-              <div class="style-guide-space-item__visual"><span style="width: 48px;"></span></div>
-            </article>
+          <h2>Spacing</h2>
+          <div class="space-box">
+            <div>
+              <span style="width: 4px; height: 4px"></span>
+              <p>4</p>
+            </div>
+            <div>
+              <span style="width: 8px; height: 8px"></span>
+              <p>8</p>
+            </div>
+            <div>
+              <span style="width: 12px; height: 12px"></span>
+              <p>12</p>
+            </div>
+            <div>
+              <span style="width: 16px; height: 16px"></span>
+              <p>16</p>
+            </div>
+            <div>
+              <span style="width: 20px; height: 20px"></span>
+              <p>20</p>
+            </div>
+            <div>
+              <span style="width: 24px; height: 24px"></span>
+              <p>24</p>
+            </div>
+            <div>
+              <span style="width: 32px; height: 32px"></span>
+              <p>32</p>
+            </div>
+            <div>
+              <span style="width: 40px; height: 40px"></span>
+              <p>40</p>
+            </div>
+            <div>
+              <span style="width: 48px; height: 48px"></span>
+              <p>48</p>
+            </div>
           </div>
         </div>
       </section>
 
       <section id="buttons" class="section-space">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Buttons</span>
-            <h2 class="section-title">Actual button variants already created in the project.</h2>
-          </div>
-
-          <div class="style-guide-grid style-guide-grid--three">
-            <article class="style-guide-card">
+          <div class="row">
+            <div class="col-12">
+              <span class="eyebrow">Buttons</span>
+              <h2 class="section-title">Actual button variants already created in the project.</h2>  
+            </div>
+            <div class="col-md-3">
               <h3 class="style-guide-card__title">Primary</h3>
-              <div class="style-guide-button-preview">
-                <button class="btn btn-brand" type="button">Primary Button</button>
-              </div>
+              <a class="btn btn-brand" type="button">Primary Button</a>
               <p class="style-guide-card__meta">Class: <code>.btn-brand</code></p>
-            </article>
-
-            <article class="style-guide-card">
+            </div>
+            <div class="col-md-3">
               <h3 class="style-guide-card__title">Outline</h3>
-              <div class="style-guide-button-preview">
-                <button class="btn btn-outline-brand" type="button">Outline Button</button>
-              </div>
+              <a class="btn btn-outline-brand" type="button">Outline Button</a>
               <p class="style-guide-card__meta">Class: <code>.btn-outline-brand</code></p>
-            </article>
-
-            <article class="style-guide-card">
+            </div>  
+            <div class="col-md-3">
               <h3 class="style-guide-card__title">Disabled</h3>
-              <div class="style-guide-button-preview style-guide-button-preview--stack">
-                <button class="btn btn-brand" type="button" disabled>Primary Disabled</button>
-                <button class="btn btn-outline-brand" type="button" disabled>Outline Disabled</button>
-              </div>
+              <a class="btn btn-brand" type="button" disabled>Primary Disabled</a>
+              <a class="btn btn-outline-brand" type="button" disabled>Outline Disabled</a>
               <p class="style-guide-card__meta">State: <code>disabled</code> attribute</p>
-            </article>
-          </div>
-
-          <div class="contact-strip u-mt-24">
-            <h3 class="contact-strip__title">Secondary</h3>
-            <p class="contact-strip__text">There is currently no dedicated custom secondary button class in the project. Only the primary and outline brand variants are defined.</p>
+            </div> 
+            <div class="col-12">
+              <div class="contact-strip u-mt-24">
+                <h3 class="contact-strip__title">Secondary</h3>
+                <p class="contact-strip__text">There is currently no dedicated custom secondary button class in the project. Only the primary and outline brand variants are defined.</p>
+              </div>
+            </div> 
           </div>
         </div>
       </section>
 
       <section id="form-elements" class="section-space section-muted">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Form Elements</span>
-            <h2 class="section-title">Actual form elements and states currently available in the project.</h2>
+          <div class="row">
+            <div class="col-12">
+              <span class="eyebrow">Form Elements</span>
+              <h2 class="section-title">Actual form elements and states currently available in the project.</h2>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgInputDefault">Input Default</label>
+              <input class="form-control" id="sgInputDefault" type="text" placeholder="Default input">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgInputFocus">Input Focus</label>
+              <input class="form-control" id="sgInputFocus" type="text" placeholder="Focused input">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgInputDefault">Input </label>
+              <input class="form-control" id="sgInputDefault" type="text" placeholder="Default input">
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgInputFocus">Input </label>
+              <input class="form-control" id="sgInputFocus" type="text" placeholder="Focused input">
+            </div>
+            <div class="col-12">
+              <p><strong>Element:</strong> <code>.form-control</code></p>
+              <p><strong>States:</strong> Default, Focus, Warning, Error</p>
+            </div>
           </div>
 
-          <div class="style-guide-form-list">
-            <article class="style-guide-form-item">
-              <div class="style-guide-form-item__preview">
-                <div class="style-guide-form-grid">
-                  <div>
-                    <label class="form-label" for="sgInputDefault">Input Default</label>
-                    <input class="form-control" id="sgInputDefault" type="text" placeholder="Default input">
-                  </div>
-                  <div class="is-guide-focus">
-                    <label class="form-label" for="sgInputFocus">Input Focus</label>
-                    <input class="form-control" id="sgInputFocus" type="text" placeholder="Focused input">
-                  </div>
-                </div>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Element:</strong> <code>.form-control</code></p>
-                <p><strong>States:</strong> Default, Focus</p>
-                <p><strong>Error:</strong> No custom error style currently defined</p>
-              </div>
-            </article>
-
-            <article class="style-guide-form-item">
-              <div class="style-guide-form-item__preview">
-                <div class="style-guide-form-grid">
-                  <div>
-                    <label class="form-label" for="sgTextareaDefault">Textarea Default</label>
-                    <textarea class="form-control" id="sgTextareaDefault" placeholder="Default textarea"></textarea>
-                  </div>
-                  <div class="is-guide-focus">
-                    <label class="form-label" for="sgTextareaFocus">Textarea Focus</label>
-                    <textarea class="form-control" id="sgTextareaFocus" placeholder="Focused textarea"></textarea>
-                  </div>
-                </div>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Element:</strong> <code>textarea.form-control</code></p>
-                <p><strong>States:</strong> Default, Focus</p>
-                <p><strong>Error:</strong> No custom error style currently defined</p>
-              </div>
-            </article>
-
-            <article class="style-guide-form-item">
-              <div class="style-guide-form-item__preview">
-                <div class="style-guide-form-grid">
-                  <div>
-                    <label class="form-label" for="sgSelectDefault">Select Default</label>
-                    <select class="form-select" id="sgSelectDefault">
-                      <option selected>Select option</option>
-                      <option>Option One</option>
-                      <option>Option Two</option>
-                    </select>
-                  </div>
-                  <div class="is-guide-focus">
-                    <label class="form-label" for="sgSelectFocus">Select Focus</label>
-                    <select class="form-select" id="sgSelectFocus">
-                      <option selected>Focused select</option>
-                      <option>Option One</option>
-                      <option>Option Two</option>
-                    </select>
-                  </div>
-                </div>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Element:</strong> <code>.form-select</code></p>
-                <p><strong>States:</strong> Default, Focus</p>
-                <p><strong>Error:</strong> No custom error style currently defined</p>
-              </div>
-            </article>
-
-            <article class="style-guide-form-item">
-              <div class="style-guide-form-item__preview">
-                <div class="style-guide-form-grid">
-                  <div class="c-control-demo">
-                    <label class="c-check">
-                      <input type="checkbox" checked>
-                      <span class="c-check__box"></span>
-                      <span>Checkbox</span>
-                    </label>
-                    <label class="c-radio">
-                      <input type="radio" name="guideRadio" checked>
-                      <span class="c-radio__dot"></span>
-                      <span>Radio</span>
-                    </label>
-                  </div>
-                </div>
-              </div>
-              <div class="style-guide-type-item__meta">
-                <p><strong>Elements:</strong> <code>.c-check</code>, <code>.c-radio</code></p>
-                <p><strong>States:</strong> Default, Checked</p>
-                <p><strong>Error:</strong> No custom error style currently defined</p>
-              </div>
-            </article>
+          <div class="row">
+            <div class="col-md-3">
+              <label class="form-label" for="sgTextareaDefault">Textarea Default</label>
+              <textarea class="form-control" id="sgTextareaDefault" placeholder="Default textarea"></textarea>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgTextareaFocus">Textarea Focus</label>
+              <textarea class="form-control" id="sgTextareaFocus" placeholder="Focused textarea"></textarea>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgTextareaFocus">Textarea Warning</label>
+              <textarea class="form-control" id="sgTextareaFocus" placeholder="Focused textarea"></textarea>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgTextareaFocus">Textarea Error</label>
+              <textarea class="form-control" id="sgTextareaFocus" placeholder="Focused textarea"></textarea>
+            </div>
+            <div class="col-12">
+              <p><strong>Element:</strong> <code>textarea.form-control</code></p>
+              <p><strong>States:</strong> Default, Focus, Warning, Error</p>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="utilities" class="section-space">
-        <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Utilities</span>
-            <h2 class="section-title">Quick helpers available in the project.</h2>
+          <div class="row">
+            <div class="col-md-3">
+              <label class="form-label" for="sgSelectDefault">Select Default</label>
+              <select class="form-select" id="sgSelectDefault">
+                <option selected>Select option</option>
+                <option>Option One</option>
+                <option>Option Two</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgSelectFocus">Select Focus</label>
+              <select class="form-select" id="sgSelectFocus">
+                <option selected>Focused select</option>
+                <option>Option One</option>
+                <option>Option Two</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgSelectFocus">Select Warning</label>
+              <select class="form-select" id="sgSelectFocus">
+                <option selected>Focused select</option>
+                <option>Option One</option>
+                <option>Option Two</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label" for="sgSelectFocus">Select Error</label>
+              <select class="form-select" id="sgSelectFocus">
+                <option selected>Focused select</option>
+                <option>Option One</option>
+                <option>Option Two</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <p><strong>Element:</strong> <code>.form-select</code></p>
+              <p><strong>States:</strong> Default, Focus, Warning, Error</p>
+            </div>
           </div>
-
-          <div class="style-guide-utility-list">
-            <article class="style-guide-card">
-              <h3 class="style-guide-card__title">Margin Classes</h3>
-              <div class="style-guide-utility-preview">
-                <div class="style-guide-utility-demo">
-                  <span class="style-guide-utility-box u-mt-16">Box</span>
-                </div>
+          <div class="row">
+            <div class="col-md-4">
+              <h3>Checkbox</h3>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                <label class="form-check-label" for="checkDefault">
+                  Default checkbox
+                </label>
               </div>
-              <p class="style-guide-card__meta"><code>.u-mt-4</code> <code>.u-mt-8</code> <code>.u-mt-12</code> <code>.u-mt-16</code> <code>.u-mt-20</code></p>
-              <p class="style-guide-card__meta"><code>.u-mb-24</code> <code>.u-mx-auto</code> <code>.u-my-32</code></p>
-            </article>
-
-            <article class="style-guide-card">
-              <h3 class="style-guide-card__title">Padding Classes</h3>
-              <div class="style-guide-utility-preview">
-                <div class="style-guide-utility-panel u-p-20">Padded panel</div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+                <label class="form-check-label" for="checkChecked">
+                  Checked checkbox
+                </label>
               </div>
-              <p class="style-guide-card__meta"><code>.u-p-4</code> <code>.u-p-8</code> <code>.u-p-12</code> <code>.u-p-16</code> <code>.u-p-20</code></p>
-              <p class="style-guide-card__meta"><code>.u-px-24</code> <code>.u-py-32</code> <code>.u-pt-40</code></p>
-            </article>
-
-            <article class="style-guide-card">
-              <h3 class="style-guide-card__title">Text Alignment</h3>
-              <div class="style-guide-utility-preview">
-                <div class="style-guide-utility-texts">
-                  <p class="text-start u-mb-8">.text-start</p>
-                  <p class="text-center u-mb-8">.text-center</p>
-                  <p class="text-end u-mb-0">.text-end</p>
-                </div>
+            </div>
+            <div class="col-md-4">
+              <h3>Radios </h3>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                <label class="form-check-label" for="radioDefault1">
+                  Default radio
+                </label>
               </div>
-              <p class="style-guide-card__meta"><code>.text-start</code> <code>.text-center</code> <code>.text-end</code></p>
-            </article>
-
-            <article class="style-guide-card">
-              <h3 class="style-guide-card__title">Display Utilities</h3>
-              <div class="style-guide-utility-preview">
-                <div class="d-flex u-gap-8 style-guide-display-demo">
-                  <span class="style-guide-display-chip">.d-flex</span>
-                  <span class="style-guide-display-chip">Flex</span>
-                </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
+                <label class="form-check-label" for="radioDefault2">
+                  Default checked radio
+                </label>
               </div>
-              <p class="style-guide-card__meta"><code>.d-block</code> <code>.d-inline-block</code> <code>.d-flex</code> <code>.d-grid</code> <code>.d-none</code></p>
-            </article>
+            </div>
+            <div class="col-md-4">
+              <h3>Switches</h3>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+                <label class="form-check-label" for="switchCheckDefault">Default switch checkbox input</label>
+              </div>
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" role="switch" id="switchCheckChecked" checked>
+                <label class="form-check-label" for="switchCheckChecked">Checked switch checkbox input</label>
+              </div>
+            </div>
+            <div class="col-12">
+              <p><strong>Elements:</strong> <code>.c-check</code>, <code>.c-radio</code></p>
+              <p><strong>States:</strong> Default, Checked</p>
+            </div>
           </div>
         </div>
       </section>
+
+   
 
       <section id="effects" class="section-space section-muted">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Effects</span>
-            <h2 class="section-title">Shadows, hover behavior, and transitions currently used in the project.</h2>
-          </div>
-
-          <div class="style-guide-effects-grid">
-            <article class="style-guide-card">
+          <div class="row">
+            <div class="col-12">
+              <span class="eyebrow">Effects</span>
+              <h2 class="section-title">Shadows, hover behavior, and transitions currently used in the project.</h2>  
+            </div>
+            <div class="col-md-4">
               <h3 class="style-guide-card__title">Shadows</h3>
               <div class="style-guide-effect-preview style-guide-effect-preview--stack">
                 <div class="style-guide-shadow-card style-guide-shadow-card--soft">Soft</div>
@@ -522,29 +542,23 @@
               <p class="style-guide-card__meta"><code>0 18px 40px rgba(15, 23, 42, 0.08)</code></p>
               <p class="style-guide-card__meta"><code>0 24px 48px rgba(15, 23, 42, 0.12)</code></p>
               <p class="style-guide-card__meta"><code>0 30px 70px rgba(15, 23, 42, 0.18)</code></p>
-            </article>
-
-            <article class="style-guide-card">
+            </div>
+            <div class="col-md-4">
               <h3 class="style-guide-card__title">Hover Effects</h3>
-              <div class="style-guide-effect-preview">
-                <div class="style-guide-hover-demo">
-                  <article class="c-card style-guide-fit-card">
-                    <div class="c-card__media">
-                      <div class="style-guide-image style-guide-image--blog style-guide-hover-image"></div>
-                    </div>
-                    <div class="c-card__body">
-                      <p class="c-card__meta">Hover</p>
-                      <h3 class="c-card__title">Image scale on hover</h3>
-                      <p class="c-card__text u-mb-0">Cards and links use subtle motion and color changes.</p>
-                    </div>
-                  </article>
+              <article class="c-card style-guide-fit-card">
+                <div class="c-card__media">
+                  <div class="style-guide-image style-guide-image--blog style-guide-hover-image"></div>
                 </div>
-              </div>
+                <div class="c-card__body">
+                  <p class="c-card__meta">Hover</p>
+                  <h3 class="c-card__title">Image scale on hover</h3>
+                  <p class="c-card__text u-mb-0">Cards and links use subtle motion and color changes.</p>
+                </div>
+              </article>
               <p class="style-guide-card__meta"><code>.c-card:hover .c-card__media img</code> scales to <code>1.04</code></p>
               <p class="style-guide-card__meta"><code>.btn-brand:hover</code> and interactive links shift color state</p>
-            </article>
-
-            <article class="style-guide-card">
+            </div>
+            <div class="col-md-4">
               <h3 class="style-guide-card__title">Transitions</h3>
               <div class="style-guide-effect-preview">
                 <div class="style-guide-transition-demo">
@@ -556,407 +570,656 @@
               </div>
               <p class="style-guide-card__meta"><code>@transition-base</code> = <code>0.3s ease</code></p>
               <p class="style-guide-card__meta">Used for buttons, tabs, pagination, dropdowns, modals, tooltips, and cards.</p>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="components" class="section-space">
+      <section class="style-guide__components section-space">
         <div class="container">
-          <div class="section-heading">
-            <span class="eyebrow">Components</span>
-            <h2 class="section-title">Other reusable components sorted from bigger patterns to smaller UI pieces.</h2>
-          </div>
-
-          <div class="style-guide-component-group">
-            <div class="style-guide-component-group__head">
-              <h3>Large Components</h3>
+          <h2>Small Elements</h2>
+          <div class="row">
+            <div class="col-md-6">
+              <div id="component-tabs" class="style-guide-tabs-showcase style-guide-component-anchor">
+                <h3>Tabs</h3>
+                <div class="c-tabs" data-tabs>
+                  <div class="c-tabs__nav" role="tablist" aria-label="Style guide tabs">
+                    <button class="c-tabs__button is-active" type="button" role="tab" aria-selected="true" data-tab-target="#styleGuideTabOverview">Overview</button>
+                    <button class="c-tabs__button" type="button" role="tab" aria-selected="false" data-tab-target="#styleGuideTabBenefits">Benefits</button>
+                    <button class="c-tabs__button" type="button" role="tab" aria-selected="false" data-tab-target="#styleGuideTabSupport">Support</button>
+                  </div>
+                  <div class="c-tabs__panel" id="styleGuideTabOverview" role="tabpanel">
+                    <h3>Flexible tab layout</h3>
+                    <p>Use tabs when you want to condense related content like feature groups, pricing details, FAQs, or onboarding steps into a smaller space.</p>
+                  </div>
+                  <div class="c-tabs__panel" id="styleGuideTabBenefits" role="tabpanel" hidden>
+                    <h3>Clearer content grouping</h3>
+                    <p>The reusable tab component helps organize multiple states without forcing everything into one long section of text or cards.</p>
+                  </div>
+                  <div class="c-tabs__panel" id="styleGuideTabSupport" role="tabpanel" hidden>
+                    <h3>Works across page types</h3>
+                    <p>Keep the same structure for service pages, landing pages, dashboards, or help flows and just swap the labels and panel content.</p>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="style-guide-grid style-guide-grid--three">
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview style-guide-component-preview--banner">
-                  <div class="hero-badge">Banner</div>
-                  <h3 class="u-mb-8">Coverage that adapts with you</h3>
-                  <p class="u-mb-0">Flexible hero/banner block.</p>
-                </div>
-                <p class="style-guide-component-label">Banner</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-slider-mini">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+            <div class="col-md-6">
+              <div id="component-progress" class="style-guide-progress-showcase style-guide-component-anchor">
+                <h3>Progress</h3>
+                <div class="c-progress">
+                  <div class="c-progress__meta">
+                    <p class="c-progress__label">Application completion</p>
+                    <span class="c-progress__value">72%</span>
+                  </div>
+                  <div class="c-progress__track">
+                    <div class="c-progress__bar" style="width: 72%;"></div>
                   </div>
                 </div>
-                <p class="style-guide-component-label">Slider</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <button class="btn btn-brand c-lightbox-trigger" type="button">Play Video</button>
-                </div>
-                <p class="style-guide-component-label">Lightbox</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-modal-mini">
-                    <span class="style-guide-modal-mini__bar"></span>
-                    <span class="style-guide-modal-mini__line"></span>
-                    <span class="style-guide-modal-mini__line style-guide-modal-mini__line--short"></span>
+              </div>
+              <div id="component-pagination" class="style-guide-pagination-showcase style-guide-component-anchor">
+                <h3 class="text-center">Pagination</h3>
+                <nav class="c-pagination" aria-label="Style guide pagination">
+                  <ul class="c-pagination__list">
+                    <li class="c-pagination__item c-pagination__item--arrow is-disabled">
+                      <a class="c-pagination__link" href="#components" aria-disabled="true">
+                        <i class="fa-solid fa-angle-left"></i>
+                      </a>
+                    </li>
+                    <li class="c-pagination__item is-active">
+                      <a class="c-pagination__link" href="#components" aria-current="page">1</a>
+                    </li>
+                    <li class="c-pagination__item">
+                      <a class="c-pagination__link" href="#components">2</a>
+                    </li>
+                    <li class="c-pagination__item">
+                      <a class="c-pagination__link" href="#components">3</a>
+                    </li>
+                    <li class="c-pagination__item">
+                      <a class="c-pagination__link" href="#components">4</a>
+                    </li>
+                    <li class="c-pagination__item c-pagination__item--arrow">
+                      <a class="c-pagination__link" href="#components" aria-label="Go to next page">
+                        <i class="fa-solid fa-angle-right"></i>
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div id="component-alert" class="style-guide-alert-showcase style-guide-component-anchor">
+                <h3>Alert</h3>
+                <div class="c-alert c-alert--success">
+                  <span class="c-alert__icon"><i class="fa-solid fa-circle-check"></i></span>
+                  <div class="c-alert__content">
+                    <h3 class="c-alert__title">Success alert</h3>
+                    <p class="c-alert__text">Your changes were saved and the account is ready for the next step.</p>
                   </div>
                 </div>
-                <p class="style-guide-component-label">Modal</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-offcanvas-mini"></div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div id="component-toast" class="style-guide-toast-showcase style-guide-component-anchor">
+                <h3>Toast</h3>
+                <div class="c-toast c-toast--success is-active">
+                  <span class="c-toast__icon"><i class="fa-solid fa-circle-check"></i></span>
+                  <div class="c-toast__body">
+                    <h3 class="c-toast__title">Saved</h3>
+                    <p class="c-toast__text">Your changes were stored successfully.</p>
+                  </div>
+                  <button class="c-toast__close" type="button" aria-label="Dismiss toast">
+                    <i class="fa-solid fa-xmark"></i>
+                  </button>
                 </div>
-                <p class="style-guide-component-label">Offcanvas</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-table-mini">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
+              </div>
+            </div>
+            
+            <div class="col-md-3">
+              <div id="component-collapse" class="style-guide-collapse-showcase style-guide-component-anchor">
+                <h3>Collapse</h3>
+                <div class="c-collapse">
+                  <button class="c-collapse__trigger" type="button" aria-expanded="false" data-collapse-target="#styleGuideCollapseContent">
+                    Policy details
+                  </button>
+                  <div class="c-collapse__content" id="styleGuideCollapseContent" hidden>
+                    <div class="c-collapse__inner">
+                      <p>Use collapse when one short detail block needs to open inline without taking the full space of an accordion list.</p>
+                    </div>
                   </div>
                 </div>
-                <p class="style-guide-component-label">Tables</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-timeline-mini">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+              </div>
+            </div>
+
+            <div class="col-md-3">
+              <div id="component-counter" class="style-guide-counter-showcase style-guide-component-anchor">
+                <h3>Counter</h3>
+                <article class="c-counter-card">
+                  <strong class="c-counter-card__value" data-counter="48">0</strong>
+                  <p class="c-counter-card__label">Policies supported</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="col-md-3">
+              <div id="component-tooltip" class="style-guide-tooltip-showcase style-guide-component-anchor">
+                <h3>Tooltip</h3>
+                <div class="c-tooltip">
+                  <button class="btn btn-outline-brand c-tooltip__trigger" type="button">Hover me</button>
+                  <span class="c-tooltip__text">Use tooltips for short helper text or quick contextual hints.</span>
+                </div>
+              </div>
+
+              <div id="component-breadcrumb" class="style-guide-breadcrumb-showcase style-guide-component-anchor">
+                <h3>Breadcrumb</h3>
+                <nav class="c-breadcrumb" aria-label="Style guide breadcrumb">
+                  <ol class="c-breadcrumb__list">
+                    <li class="c-breadcrumb__item">
+                      <a class="c-breadcrumb__link" href="#components">Home</a>
+                    </li>
+                    <li class="c-breadcrumb__item">
+                      <a class="c-breadcrumb__link" href="#components">Guides</a>
+                    </li>
+                    <li class="c-breadcrumb__item" aria-current="page">Style Guide</li>
+                  </ol>
+                </nav>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div id="component-spinner" class="style-guide-spinner-showcase style-guide-component-anchor">
+                <h3>Spinner</h3>
+                <span class="c-spinner" aria-hidden="true"></span>
+              </div>
+
+              <div id="component-badge" class="style-guide-badge-showcase style-guide-component-anchor">
+                <h3>Badge</h3>
+                <span class="c-badge c-badge--primary">Featured</span>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div id="component-dropdown" class="style-guide-dropdown-showcase style-guide-component-anchor">
+                <h3>Dropdown</h3>
+                <div class="c-dropdown">
+                  <button class="btn btn-outline-brand c-dropdown__trigger" type="button" aria-expanded="false" data-dropdown-trigger>
+                    Actions
+                    <i class="fa-solid fa-angle-down"></i>
+                  </button>
+                  <div class="c-dropdown__menu" hidden>
+                    <a class="c-dropdown__link" href="#components">
+                      <i class="fa-regular fa-user"></i>
+                      <span>Profile</span>
+                    </a>
+                    <a class="c-dropdown__link" href="#components">
+                      <i class="fa-regular fa-credit-card"></i>
+                      <span>Billing</span>
+                    </a>
+                    <a class="c-dropdown__link" href="#components">
+                      <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                      <span>Sign out</span>
+                    </a>
                   </div>
                 </div>
-                <p class="style-guide-component-label">Timeline</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-pricing-card c-pricing-card--featured style-guide-fit-card">
-                    <span class="c-badge c-badge--primary">Popular</span>
-                    <p class="c-pricing-card__price">$49 <span>/mo</span></p>
-                    <ul class="c-pricing-card__list">
-                      <li><i class="fa-solid fa-check"></i><span>Priority support</span></li>
-                      <li><i class="fa-solid fa-check"></i><span>Custom limits</span></li>
-                    </ul>
+              </div>
+
+              <div id="component-popover" class="style-guide-popover-showcase style-guide-component-anchor">
+                <h3>Popover</h3>
+                <div class="c-popover">
+                  <button class="btn btn-outline-brand c-popover__trigger" type="button" aria-expanded="false" data-popover-trigger>
+                    Quick info
+                    <i class="fa-solid fa-circle-info"></i>
+                  </button>
+                  <div class="c-popover__panel" hidden>
+                    <h3 class="c-popover__title">Reusable popover</h3>
+                    <p class="c-popover__text">Use this pattern for short helper text, account tips, field guidance, or small action summaries.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 d-flex gap-3">
+              <div id="component-modal" class="style-guide-modal-showcase style-guide-component-anchor">
+                <h3>Modal</h3>
+                <button class="btn btn-brand" type="button" data-modal-target="#styleGuideDemoModal">
+                    <span>Open modal</span>
+                </button>
+              </div>
+
+              <div id="component-offcanvas" class="style-guide-offcanvas-showcase style-guide-component-anchor">
+                <h3>offcanvas</h3>
+                <button class="btn btn-outline-brand" type="button" data-offcanvas-target="#styleGuideOffcanvas">
+                    <span>Open offcanvas</span>
+                </button>
+              </div>
+            </div>
+            <div class="col-md-4"></div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <span class="eyebrow">Components</span>
+              <h2 class="section-title">Other reusable components sorted from bigger patterns to smaller UI pieces.</h2>
+            </div>
+            <div class="col-12">
+              <div class="style-guide-component-index">
+                <div class="style-guide-component-index__list">
+                  <a class="style-guide-component-index__link" href="#component-static-banner">Static Banner</a>
+                  <a class="style-guide-component-index__link" href="#component-slider-banner">Slider Banner</a>
+                  <a class="style-guide-component-index__link" href="#component-lightbox">Lightbox</a>
+                  <a class="style-guide-component-index__link" href="#component-modal">Modal</a>
+                  <a class="style-guide-component-index__link" href="#component-offcanvas">Offcanvas</a>
+                  <a class="style-guide-component-index__link" href="#component-tables">Tables</a>
+                  <a class="style-guide-component-index__link" href="#component-timeline">Timeline</a>
+                  <a class="style-guide-component-index__link" href="#component-pricing">Pricing</a>
+                  <a class="style-guide-component-index__link" href="#component-upload">Upload</a>
+                  <a class="style-guide-component-index__link" href="#component-team-card">Team Card</a>
+                  <a class="style-guide-component-index__link" href="#component-testimonial-card">Testimonial Card</a>
+                  <a class="style-guide-component-index__link" href="#component-blog-card">Blog Card</a>
+                  <a class="style-guide-component-index__link" href="#component-accordion">Accordion</a>
+                  <a class="style-guide-component-index__link" href="#component-tabs">Tabs</a>
+                  <a class="style-guide-component-index__link" href="#component-dropdown">Dropdown</a>
+                  <a class="style-guide-component-index__link" href="#component-collapse">Collapse</a>
+                  <a class="style-guide-component-index__link" href="#component-pagination">Pagination</a>
+                  <a class="style-guide-component-index__link" href="#component-popover">Popover</a>
+                  <a class="style-guide-component-index__link" href="#component-progress">Progress</a>
+                  <a class="style-guide-component-index__link" href="#component-state-card">State Card</a>
+                  <a class="style-guide-component-index__link" href="#component-empty-state">Empty State</a>
+                  <a class="style-guide-component-index__link" href="#component-skeleton">Skeleton</a>
+                  <a class="style-guide-component-index__link" href="#component-breadcrumb">Breadcrumb</a>
+                  <a class="style-guide-component-index__link" href="#component-counter">Counter</a>
+                  <a class="style-guide-component-index__link" href="#component-alert">Alert</a>
+                  <a class="style-guide-component-index__link" href="#component-cookie-bar">Cookie Bar</a>
+                  <a class="style-guide-component-index__link" href="#component-badge">Badge</a>
+                  <a class="style-guide-component-index__link" href="#component-spinner">Spinner</a>
+                  <a class="style-guide-component-index__link" href="#component-toast">Toast</a>
+                  <a class="style-guide-component-index__link" href="#component-tooltip">Tooltip</a>
+                  <a class="style-guide-component-index__link" href="#component-card-base">Card Base</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div id="component-static-banner" class="style-guide-component-anchor">
+              <h3>Static Banner</h3>
+              <p>Single slide, no arrows or dots.</p>
+              <div class="c-banner js-banner-slider" aria-label="Static promotional banner">
+                <div class="c-banner__frame">
+                  <div class="c-banner__track swiper">
+                    <div class="swiper-wrapper">
+                      <article class="c-banner__slide swiper-slide">
+                        <div class="c-banner__image c-banner__image--teal" aria-hidden="true"></div>
+                        <div class="c-banner__content">
+                          <div class="c-banner__inner">
+                            <span class="c-banner__eyebrow">Single slide banner</span>
+                            <h2 class="c-banner__title">Launch faster with a reusable hero banner.</h2>
+                            <p class="c-banner__text">Keep the same structure across landing pages and let the script decide whether it stays static or becomes a slider.</p>
+                            <div class="c-banner__actions d-flex flex-wrap gap-3">
+                              <a class="btn btn-brand" href="#buttons">Primary action</a>
+                              <a class="btn btn-outline-brand" href="#components">Learn more</a>
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                  <div class="c-banner__controls" aria-hidden="true">
+                    <div class="c-banner__pagination js-banner-pagination"></div>
+                    <div class="c-banner__arrows">
+                      <button class="c-banner__arrow js-banner-prev" type="button" aria-label="Previous slide">
+                        <i class="fa-solid fa-arrow-left"></i>
+                      </button>
+                      <button class="c-banner__arrow js-banner-next" type="button" aria-label="Next slide">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div id="component-slider-banner" class="style-guide-component-anchor">
+              <h2>Slider Banner</h2>
+              <p>Multiple slides with styled arrows and dots.</p>
+              <div class="c-banner js-banner-slider" data-banner-autoplay="true" data-banner-delay="4800" aria-label="Promotional banner slider">
+                <div class="c-banner__frame">
+                  <div class="c-banner__track swiper">
+                    <div class="swiper-wrapper">
+                      <article class="c-banner__slide swiper-slide">
+                        <div class="c-banner__image c-banner__image--marine" aria-hidden="true"></div>
+                        <div class="c-banner__content">
+                          <div class="c-banner__inner">
+                            <span class="c-banner__eyebrow">Multi-slide banner</span>
+                            <h2 class="c-banner__title">Rotate featured offers without changing the component.</h2>
+                            <p class="c-banner__text">Drop in extra slide items and the component automatically upgrades into a Swiper banner with pagination and navigation.</p>
+                            <div class="c-banner__actions d-flex flex-wrap gap-3">
+                              <a class="btn btn-brand" href="#components">Explore offers</a>
+                              <a class="btn btn-outline-brand" href="#utilities">View utilities</a>
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                      <article class="c-banner__slide swiper-slide">
+                        <div class="c-banner__image c-banner__image--sand" aria-hidden="true"></div>
+                        <div class="c-banner__content">
+                          <div class="c-banner__inner">
+                            <span class="c-banner__eyebrow">Styled controls</span>
+                            <h2 class="c-banner__title">Arrows and dots stay visually tied to the banner.</h2>
+                            <p class="c-banner__text">The control cluster uses glassmorphism styling so it feels intentional on top of image or gradient-based slide backgrounds.</p>
+                            <div class="c-banner__actions d-flex flex-wrap gap-3">
+                              <a class="btn btn-brand" href="#effects">See effects</a>
+                              <a class="btn btn-outline-brand" href="#colors">Browse colors</a>
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                      <article class="c-banner__slide swiper-slide">
+                        <div class="c-banner__image c-banner__image--teal" aria-hidden="true"></div>
+                        <div class="c-banner__content">
+                          <div class="c-banner__inner">
+                            <span class="c-banner__eyebrow">Reusable structure</span>
+                            <h2 class="c-banner__title">Use the same HTML for campaigns, promos, and landing pages.</h2>
+                            <p class="c-banner__text">Only the slide content changes, which keeps implementation simple while still supporting richer storytelling when needed.</p>
+                            <div class="c-banner__actions d-flex flex-wrap gap-3">
+                              <a class="btn btn-brand" href="#typography">Check type</a>
+                              <a class="btn btn-outline-brand" href="#form-elements">Open forms</a>
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                    </div>
+                  </div>
+                  <div class="c-banner__controls">
+                    <div class="c-banner__pagination js-banner-pagination"></div>
+                    <div class="c-banner__arrows">
+                      <button class="c-banner__arrow js-banner-prev" type="button" aria-label="Previous slide">
+                        <i class="fa-solid fa-arrow-left"></i>
+                      </button>
+                      <button class="c-banner__arrow js-banner-next" type="button" aria-label="Next slide">
+                        <i class="fa-solid fa-arrow-right"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div id="component-lightbox" class="style-guide-component-anchor">
+                <h3>Lightbox</h3>
+                <p>Live video lightbox example using the same trigger and modal structure as the main page component.</p>
+              <code>.c-lightbox-preview + .c-video-modal</code>
+              <div class="c-lightbox-preview">
+                <span class="eyebrow">Video Section</span>
+                <h2 class="section-title">Use this lightbox when you want to open a promo video, walkthrough, testimonial, or campaign overview without leaving the page.</h2>
+                <p class="section-text">The trigger opens a reusable modal with an embedded video frame, and the current script resets playback when the modal closes.</p>
+                <button class="btn btn-brand c-lightbox-trigger" type="button" data-modal-target="#styleGuideVideoModal">
+                  <i class="fa-solid fa-circle-play"></i>
+                  <span>Watch Lightbox Demo</span>
+                </button>
+              </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              
+            </div>
+            <div class="col-md-4">
+              
+            </div>
+            <div class="col-md-8">
+              <div id="component-tables" class="style-guide-table-showcase style-guide-component-anchor">
+                <h3>Tables</h3>
+                <div class="c-table-wrap">
+                  <table class="c-table">
+                    <thead>
+                      <tr>
+                        <th>Customer</th>
+                        <th>Plan</th>
+                        <th>Status</th>
+                        <th>Renewal</th>
+                        <th>Monthly</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Olivia Brown</td>
+                        <td>Premium Auto</td>
+                        <td>Active</td>
+                        <td>Apr 24, 2026</td>
+                        <td>$64</td>
+                      </tr>
+                      <tr>
+                        <td>Daniel Lee</td>
+                        <td>Home Protect</td>
+                        <td>Pending</td>
+                        <td>May 08, 2026</td>
+                        <td>$82</td>
+                      </tr>
+                      <tr>
+                        <td>Sophia Patel</td>
+                        <td>Bundle Plus</td>
+                        <td>Active</td>
+                        <td>Jun 14, 2026</td>
+                        <td>$119</td>
+                      </tr>
+                      <tr>
+                        <td>James Walker</td>
+                        <td>Starter Auto</td>
+                        <td>Review</td>
+                        <td>Jul 02, 2026</td>
+                        <td>$47</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div id="component-timeline" class="style-guide-timeline-showcase style-guide-component-anchor">
+                <h3>Timeline</h3>
+                <div class="c-timeline">
+                  <article class="c-timeline__item">
+                    <div class="c-timeline__card">
+                      <span class="c-timeline__step">Step 01</span>
+                      <h3>Choose a plan</h3>
+                      <p>Start with the coverage option that fits the customer's goals, budget, and level of protection.</p>
+                    </div>
+                  </article>
+                  <article class="c-timeline__item">
+                    <div class="c-timeline__card">
+                      <span class="c-timeline__step">Step 02</span>
+                      <h3>Customize details</h3>
+                      <p>Add key preferences, household information, or policy extras without changing the reusable layout.</p>
+                    </div>
+                  </article>
+                  <article class="c-timeline__item">
+                    <div class="c-timeline__card">
+                      <span class="c-timeline__step">Step 03</span>
+                      <h3>Activate coverage</h3>
+                      <p>Confirm the setup and move the customer into an active state with a clear, easy-to-follow summary.</p>
+                    </div>
                   </article>
                 </div>
-                <p class="style-guide-component-label">Pricing</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-upload style-guide-fit-card">
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div id="component-pricing" class="style-guide-pricing-showcase style-guide-component-anchor">
+                <h3>Pricing</h3>
+                <article class="c-pricing-card c-pricing-card--featured">
+                  <span class="c-badge c-badge--primary">Popular</span>
+                  <p class="c-pricing-card__price">$49 <span>/mo</span></p>
+                  <p>Use this reusable pricing card for plan comparisons, offer tiers, or package highlights.</p>
+                  <ul class="c-pricing-card__list">
+                    <li><i class="fa-solid fa-check"></i><span>Priority support</span></li>
+                    <li><i class="fa-solid fa-check"></i><span>Custom limits</span></li>
+                    <li><i class="fa-solid fa-check"></i><span>Advanced reporting</span></li>
+                  </ul>
+                  <a class="btn btn-brand w-100" href="#components">Choose plan</a>
+                </article>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div id="component-upload" class="style-guide-upload-showcase style-guide-component-anchor">
+                <h3>Upload</h3>
+                <div class="style-guide-upload-card">
+                  <label class="c-upload" for="styleGuideUploadInput">
                     <span class="c-upload__icon"><i class="fa-solid fa-cloud-arrow-up"></i></span>
-                    <h3 class="c-upload__title">Upload files</h3>
-                    <p class="c-upload__text u-mb-0">Drag and drop or browse.</p>
+                    <h4 class="c-upload__title">Upload files</h4>
+                    <p class="c-upload__text">Use this reusable upload block for documents, assets, or supporting files on forms and dashboards.</p>
+                    <span class="btn btn-brand">Browse files</span>
+                    <input id="styleGuideUploadInput" type="file" name="style_guide_upload">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div id="component-team-card" class="style-guide-team-showcase style-guide-component-anchor">
+                <h3>Team Card</h3>
+                <article class="c-team-card">
+                  <div class="style-guide-image style-guide-image--team"></div>
+                  <div class="c-team-card__body">
+                    <span class="c-team-card__role">Advisor</span>
+                    <h3>Jamie Carter</h3>
+                    <p>Client strategy lead with a focus on onboarding, retention, and campaign clarity.</p>
                   </div>
-                </div>
-                <p class="style-guide-component-label">Upload</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-team-card style-guide-fit-card">
-                    <div class="style-guide-image style-guide-image--team"></div>
-                    <div class="c-team-card__body">
-                      <span class="c-team-card__role">Advisor</span>
-                      <h3>Jamie Carter</h3>
-                      <p class="u-mb-0">Client strategy lead.</p>
-                    </div>
-                  </article>
-                </div>
-                <p class="style-guide-component-label">Team Card</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-testimonial-card style-guide-fit-card">
-                    <div class="c-testimonial-card__stars">
-                      <i class="fa-solid fa-star"></i>
-                      <i class="fa-solid fa-star"></i>
-                      <i class="fa-solid fa-star"></i>
-                      <i class="fa-solid fa-star"></i>
-                      <i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="c-testimonial-card__quote">"Fast, clear, and dependable service."</p>
-                    <div class="c-testimonial-card__author">
-                      <div class="style-guide-avatar"></div>
-                      <div class="c-testimonial-card__meta">
-                        <strong>Taylor Smith</strong>
-                        <span>Homeowner</span>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-                <p class="style-guide-component-label">Testimonial Card</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-card style-guide-fit-card">
-                    <div class="style-guide-image style-guide-image--blog"></div>
-                    <div class="c-card__body">
-                      <p class="c-card__meta">Blog</p>
-                      <h3 class="c-card__title">Ways to simplify policy updates</h3>
-                      <p class="c-card__text u-mb-0">Reusable content card.</p>
-                    </div>
-                  </article>
-                </div>
-                <p class="style-guide-component-label">Blog Card</p>
-              </article>
+                </article>
+              </div>
             </div>
-          </div>
-
-          <div class="style-guide-component-group">
-            <div class="style-guide-component-group__head">
-              <h3>Medium Components</h3>
+            <div class="col-md-4">
+              <div id="component-testimonial-card" class="style-guide-testimonial-showcase style-guide-component-anchor">
+                <h3>Testimonial Card</h3>
+                <article class="c-testimonial-card">
+                  <div class="c-testimonial-card__stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                  <p class="c-testimonial-card__quote">"Fast, clear, and dependable support that made the whole process feel easy from start to finish."</p>
+                  <div class="c-testimonial-card__author">
+                    <div class="style-guide-avatar"></div>
+                    <div class="c-testimonial-card__meta">
+                      <strong>Taylor Smith</strong>
+                      <span>Homeowner</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
             </div>
-            <div class="style-guide-grid style-guide-grid--three">
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <details class="accordion-item style-guide-fit-card" open>
-                    <summary class="accordion-trigger">Accordion item</summary>
+            <div class="col-md-8">
+              <div id="component-blog-card" class="style-guide-blog-showcase style-guide-component-anchor">
+                <h3>Blog Card</h3>
+                <article class="c-blog-card">
+                  <div class="style-guide-image style-guide-image--blog"></div>
+                  <div class="c-blog-card__body">
+                    <div class="c-blog-card__meta">
+                      <span>Blog</span>
+                      <span>6 min read</span>
+                    </div>
+                    <h3>Ways to simplify policy updates for customers</h3>
+                    <p>Use this reusable blog card for insights, guides, announcements, or editorial content blocks across landing pages.</p>
+                    <a class="btn btn-outline-brand" href="#components">Read article</a>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="col-12">
+              <div id="component-accordion" class="style-guide-accordion-showcase style-guide-component-anchor">
+                <h3>Accordion</h3>
+                <div class="faq-accordion">
+                  <details class="accordion-item" open>
+                    <summary class="accordion-trigger">Can this accordion component be reused across different page types?</summary>
                     <div class="accordion-content">
-                      <div class="accordion-content__inner">Expandable content preview.</div>
+                      <p>Yes. Use the same structure for FAQs, onboarding steps, policy details, service lists, or expandable support content without changing the base component.</p>
+                    </div>
+                  </details>
+                  <details class="accordion-item">
+                    <summary class="accordion-trigger">Does it already support open and close animation?</summary>
+                    <div class="accordion-content">
+                      <p>Yes. The current script animates the details element height so the accordion feels smoother than the default browser behavior.</p>
+                    </div>
+                  </details>
+                  <details class="accordion-item">
+                    <summary class="accordion-trigger">When should I use accordion instead of tabs?</summary>
+                    <div class="accordion-content">
+                      <p>Use accordion when users may need to scan multiple stacked answers at once. Tabs work better when content belongs to separate views where only one panel should be visible.</p>
                     </div>
                   </details>
                 </div>
-                <p class="style-guide-component-label">Accordion</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-tabs style-guide-fit-card">
-                    <div class="c-tabs__nav">
-                      <button class="c-tabs__button is-active" type="button">Overview</button>
-                      <button class="c-tabs__button" type="button">Details</button>
-                    </div>
-                    <div class="c-tabs__panel">
-                      <h3>Tabbed content</h3>
-                      <p class="u-mb-0">Single panel preview.</p>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Tabs</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview style-guide-component-preview--overflow">
-                  <div class="c-dropdown is-active">
-                    <button class="btn btn-outline-brand c-dropdown__trigger" type="button">Actions <i class="fa-solid fa-angle-down"></i></button>
-                    <div class="c-dropdown__menu">
-                      <a class="c-dropdown__link" href="#">Profile</a>
-                      <a class="c-dropdown__link" href="#">Billing</a>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Dropdown</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-collapse style-guide-fit-card">
-                    <button class="c-collapse__trigger" type="button" aria-expanded="true">Collapse item</button>
-                    <div class="c-collapse__content" style="height: auto;">
-                      <div class="c-collapse__inner">Expandable content block.</div>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Collapse</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <nav class="c-pagination" aria-label="Preview pagination">
-                    <ul class="c-pagination__list">
-                      <li class="c-pagination__item"><a class="c-pagination__link" href="#"><i class="fa-solid fa-angle-left"></i></a></li>
-                      <li class="c-pagination__item is-active"><a class="c-pagination__link" href="#" aria-current="page">1</a></li>
-                      <li class="c-pagination__item"><a class="c-pagination__link" href="#">2</a></li>
-                      <li class="c-pagination__item"><a class="c-pagination__link" href="#"><i class="fa-solid fa-angle-right"></i></a></li>
-                    </ul>
-                  </nav>
-                </div>
-                <p class="style-guide-component-label">Pagination</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview style-guide-component-preview--overflow">
-                  <div class="c-popover is-active">
-                    <button class="btn btn-outline-brand c-popover__trigger" type="button" aria-expanded="true">Info</button>
-                    <div class="c-popover__panel">
-                      <h3 class="c-popover__title">Popover</h3>
-                      <p class="c-popover__text u-mb-0">Extra information block.</p>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Popover</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-progress style-guide-fit-card">
-                    <div class="c-progress__meta">
-                      <p class="c-progress__label">Completion</p>
-                      <span class="c-progress__value">72%</span>
-                    </div>
-                    <div class="c-progress__track">
-                      <div class="c-progress__bar" style="width: 72%;"></div>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Progress</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-state-card c-state-card--success style-guide-fit-card">
-                    <span class="c-state-card__icon"><i class="fa-solid fa-circle-check"></i></span>
-                    <h3>Success state</h3>
-                    <p class="u-mb-0">Ready to continue.</p>
-                  </article>
-                </div>
-                <p class="style-guide-component-label">State Card</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-empty-state style-guide-fit-card">
-                    <span class="c-empty-state__icon"><i class="fa-regular fa-folder-open"></i></span>
-                    <h3 class="c-empty-state__title">Nothing here</h3>
-                    <p class="c-empty-state__text u-mb-0">Use when a list has no content.</p>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Empty State</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-skeleton-stack">
-                    <span class="c-skeleton c-skeleton--title"></span>
-                    <span class="c-skeleton c-skeleton--text"></span>
-                    <span class="c-skeleton c-skeleton--text"></span>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Skeleton</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <nav class="c-breadcrumb" aria-label="Preview breadcrumb">
-                    <ol class="c-breadcrumb__list">
-                      <li class="c-breadcrumb__item"><a class="c-breadcrumb__link" href="#">Home</a></li>
-                      <li class="c-breadcrumb__item"><a class="c-breadcrumb__link" href="#">Guides</a></li>
-                      <li class="c-breadcrumb__item" aria-current="page">Style Guide</li>
-                    </ol>
-                  </nav>
-                </div>
-                <p class="style-guide-component-label">Breadcrumb</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-counter-card">
-                    <strong>48K</strong>
-                    <span>Policies supported</span>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Counter</p>
-              </article>
+              </div>
             </div>
-          </div>
-
-          <div class="style-guide-component-group">
-            <div class="style-guide-component-group__head">
-              <h3>Small Components</h3>
+            
+            
+            
+            
+            <div class="col-md-6">
+              
             </div>
-            <div class="style-guide-grid style-guide-grid--three">
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-alert c-alert--success style-guide-fit-card">
-                    <span class="c-alert__icon"><i class="fa-solid fa-circle-check"></i></span>
-                    <div class="c-alert__content">
-                      <h3 class="c-alert__title">Success alert</h3>
-                      <p class="c-alert__text u-mb-0">Everything looks good.</p>
-                    </div>
+            
+            <div class="col-md-6">
+              <div id="component-state-card" class="style-guide-state-showcase style-guide-component-anchor">
+                <h3>State Card</h3>
+                <article class="c-state-card c-state-card--success">
+                  <span class="c-state-card__icon"><i class="fa-solid fa-circle-check"></i></span>
+                  <h3>Success state</h3>
+                  <p>Your policy update was submitted successfully and is now ready for review.</p>
+                  <a class="btn btn-brand" href="#components">View summary</a>
+                </article>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div id="component-empty-state" class="style-guide-empty-state-showcase style-guide-component-anchor">
+                <h3>Empty State</h3>
+                <div class="c-empty-state">
+                  <span class="c-empty-state__icon"><i class="fa-regular fa-folder-open"></i></span>
+                  <h3 class="c-empty-state__title">Nothing here yet</h3>
+                  <p class="c-empty-state__text">Use this component when a list, dashboard, or inbox has no content to show.</p>
+                  <a class="btn btn-outline-brand" href="#components">Create item</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              
+            </div>
+            
+            <div class="col-md-3">
+              <div id="component-skeleton" class="style-guide-skeleton-showcase style-guide-component-anchor">
+                <h3>Skeleton</h3>
+                <div class="c-skeleton-card">
+                  <span class="c-skeleton c-skeleton--media"></span>
+                  <span class="c-skeleton c-skeleton--title"></span>
+                  <span class="c-skeleton c-skeleton--text"></span>
+                  <span class="c-skeleton c-skeleton--text"></span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-md-2">
+              
+            </div>
+            
+            <div class="col-md-6">
+              <div id="component-cookie-bar" class="style-guide-cookie-showcase style-guide-component-anchor">
+                <h3>Cookie Bar</h3>
+                <div class="c-cookie-bar">
+                  <h2 class="c-cookie-bar__title">We value your privacy</h2>
+                  <p class="c-cookie-bar__text">Use this reusable consent bar for cookies, tracking preferences, or compliance messaging. <a class="c-cookie-bar__link" href="#components">Learn more</a>.</p>
+                  <div class="c-cookie-bar__actions">
+                    <button class="btn btn-outline-brand" type="button">Reject</button>
+                    <button class="btn btn-brand" type="button">Accept</button>
                   </div>
                 </div>
-                <p class="style-guide-component-label">Alert</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <span class="c-badge c-badge--primary">Badge</span>
-                </div>
-                <p class="style-guide-component-label">Badge</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="style-guide-cookie-mini">
-                    <p>Cookies enabled for a better experience.</p>
-                    <div class="style-guide-cookie-mini__actions">
-                      <button class="btn btn-outline-brand" type="button">Reject</button>
-                      <button class="btn btn-brand" type="button">Accept</button>
-                    </div>
+              </div>
+            </div>
+            
+            
+            <div class="col-md-3">
+              <div id="component-card-base" class="style-guide-card-base-showcase style-guide-component-anchor">
+                <h3>Card Base</h3>
+                <article class="c-card">
+                  <div class="c-card__body">
+                    <p class="c-card__meta">Base Card</p>
+                    <h3 class="c-card__title">Reusable card foundation</h3>
+                    <p class="c-card__text">Use this base structure across content cards, promos, and supporting information blocks.</p>
                   </div>
-                </div>
-                <p class="style-guide-component-label">Cookie Bar</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <span class="c-spinner" aria-hidden="true"></span>
-                </div>
-                <p class="style-guide-component-label">Spinner</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-toast is-active style-guide-fit-card">
-                    <div class="c-toast__body">
-                      <h3 class="c-toast__title">Saved</h3>
-                      <p class="c-toast__text u-mb-0">Your changes were stored.</p>
-                    </div>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Toast</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-tooltip">
-                    <button class="btn btn-outline-brand c-tooltip__trigger" type="button">Hover</button>
-                    <span class="c-tooltip__text">Helpful note</span>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Tooltip</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <article class="c-card style-guide-fit-card">
-                    <div class="c-card__body">
-                      <p class="c-card__meta">Base Card</p>
-                      <h3 class="c-card__title">Reusable card foundation</h3>
-                      <p class="c-card__text u-mb-0">Used across multiple sections.</p>
-                    </div>
-                  </article>
-                </div>
-                <p class="style-guide-component-label">Card Base</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="section-heading style-guide-fit-card">
-                    <span class="eyebrow">Section</span>
-                    <h3 class="section-title">Section Heading</h3>
-                    <p class="section-text u-mb-0">Reusable heading block.</p>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Section Heading</p>
-              </article>
-              <article class="style-guide-card style-guide-card--component">
-                <div class="style-guide-component-preview">
-                  <div class="c-control-demo style-guide-control-stack">
-                    <label class="c-check">
-                      <input type="checkbox" checked>
-                      <span class="c-check__box"></span>
-                      <span>Checkbox</span>
-                    </label>
-                    <label class="c-radio">
-                      <input type="radio" checked>
-                      <span class="c-radio__dot"></span>
-                      <span>Radio</span>
-                    </label>
-                  </div>
-                </div>
-                <p class="style-guide-component-label">Form Controls</p>
-              </article>
+                </article>
+              </div>
             </div>
           </div>
         </div>
@@ -971,6 +1234,90 @@
       </div>
     </footer>
   </div>
+
+  <div class="c-modal c-video-modal" id="styleGuideVideoModal" aria-hidden="true">
+    <div class="c-modal__backdrop" data-modal-close></div>
+    <div class="c-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="styleGuideVideoModalTitle">
+      <div class="c-modal__header">
+        <div>
+          <span class="eyebrow">Video Overview</span>
+          <h2 class="c-modal__title" id="styleGuideVideoModalTitle">Reusable lightbox modal</h2>
+        </div>
+        <button class="c-modal__close" type="button" aria-label="Close video modal" data-modal-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="c-modal__body">
+        <div class="c-video-frame">
+          <iframe
+            data-video-frame
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0"
+            title="Style guide lightbox demo video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="c-modal" id="styleGuideDemoModal" aria-hidden="true">
+    <div class="c-modal__backdrop" data-modal-close></div>
+    <div class="c-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="styleGuideDemoModalTitle">
+      <div class="c-modal__header">
+        <div>
+          <span class="eyebrow">Starter Modal</span>
+          <h2 class="c-modal__title" id="styleGuideDemoModalTitle">A reusable modal can handle promos, forms, and quick actions.</h2>
+          <p class="c-modal__text">This example uses the same modal component as the rest of the starter, shown here as a live style guide reference.</p>
+        </div>
+        <button class="c-modal__close" type="button" aria-label="Close modal" data-modal-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="c-modal__body">
+        <p class="mb-0">Use this modal pattern for announcements, lead capture, short forms, confirmation states, or any focused content that should appear without navigating away from the page.</p>
+      </div>
+      <div class="c-modal__footer">
+        <button class="btn btn-outline-brand" type="button" data-modal-close>Close</button>
+        <a class="btn btn-brand" href="#components">Back to Components</a>
+      </div>
+    </div>
+  </div>
+
+  <aside class="c-offcanvas" id="styleGuideOffcanvas" aria-hidden="true">
+    <div class="c-offcanvas__backdrop" data-offcanvas-close></div>
+    <div class="c-offcanvas__dialog" role="dialog" aria-modal="true" aria-labelledby="styleGuideOffcanvasTitle">
+      <div class="c-offcanvas__header">
+        <div>
+          <span class="eyebrow">Starter Offcanvas</span>
+          <h2 class="c-offcanvas__title" id="styleGuideOffcanvasTitle">A reusable offcanvas can hold quick navigation, filters, or supporting content.</h2>
+          <p class="c-offcanvas__text">This is a live style guide example using the same offcanvas behavior as the rest of the starter.</p>
+        </div>
+        <button class="c-offcanvas__close" type="button" aria-label="Close offcanvas" data-offcanvas-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="c-offcanvas__body">
+        <div class="c-offcanvas__meta">
+          <article class="c-offcanvas__card">
+            <h3>Useful for</h3>
+            <p>Mobile menus, quick filters, campaign callouts, mini carts, or stacked secondary actions.</p>
+          </article>
+          <article class="c-offcanvas__card">
+            <h3>Reusable structure</h3>
+            <p>Keep the header, body, and footer consistent, then swap in project-specific content per page.</p>
+          </article>
+          <article class="c-offcanvas__card">
+            <h3>Interaction notes</h3>
+            <p>The panel closes from the backdrop, close icon, footer button, or the Escape key using the existing script.</p>
+          </article>
+        </div>
+      </div>
+      <div class="c-offcanvas__footer">
+        <button class="btn btn-outline-brand" type="button" data-offcanvas-close>Close</button>
+        <a class="btn btn-brand" href="#components">Back to Components</a>
+      </div>
+    </div>
+  </aside>
 
   <div class="c-cookie-bar" id="cookieBar" aria-live="polite">
     <h2 class="c-cookie-bar__title">We value your privacy</h2>
@@ -992,3 +1339,4 @@
   <script src="./assets/js/main.js"></script>
 </body>
 </html>
+
